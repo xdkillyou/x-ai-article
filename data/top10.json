@@ -2,10 +2,10 @@
   {
     "id": "2026-11-01_to_2026-11-30",
     "file": "top10/2026-11-01_to_2026-11-30-ai-apps-top10.md",
-    "title": "2026 年 11 月 熱門 AI 應用文章 Top 10",
+    "title": "2026-11-01 ～ 2026-11-30 熱門 AI 應用文章 Top 10",
     "start": "2026-11-01",
     "end": "2026-11-30",
-    "summary": "這個月的 AI 應用爆文，多半是「具體成果＋可照做的拆解」：影片、網頁、清單或編號步驟，讓人看完就想存起來，所以書籤數普遍高。另一個共同點是反直覺或對比的切角，例如「AI 變笨其實是記憶太多」「兩個提示詞做出完整 UI」「我跟她不一樣」。簡中和日文的應用類貼文表現不輸英文，清單、流程和長文教學是三種最穩的格式。",
+    "summary": "這個月的入選文章，A 類（怎麼用 AI）集中在「讓 agent 少犯錯」：定期清理記憶檔、把糾正寫成 lint 規則、用目標和驗收取代逐步指揮、用官方指南學工作流。B 類（AI 的應用）以影像和 3D 為主：Blender 加 Python 做短片、用 3D 都市資料做空拍、影片與網頁互轉的 Skill，另有一則前端 UI。共通的好做法是「先給清楚的驗收條件，再讓 AI 動手」。依規格書 v1 重新檢視，第 5、6、10 則的做法細節放在留言、連結或之後才公開，這次只當作可追的線索。",
     "posts": [
       {
         "rank": 1,
@@ -16,14 +16,42 @@
         "datetime": "2026-11-13 20:45",
         "language": "日文",
         "is_article": false,
-        "views": 334540,
-        "likes": 791,
-        "bookmarks": 1638,
-        "retweets": 41,
-        "point": "「Muse 變笨了」可能不是模型劣化，而是自己的記憶和 AGENTS.md 長太多、互相矛盾，要定期清理",
-        "why_viral": "接住大家共同的抱怨（AI 變笨），給一個反直覺的原因（問題在自己的記憶檔），再用官方最佳實踐（CLAUDE.md 建議 200 行內）當佐證，最後一句收成「從只會加，改成會減」",
-        "how_to_borrow": "用「大家以為是 A，其實是 B」的切角寫自己的 agent 心得，例如 MCP 很吃 token、用 MCP 操作 Unity 很慢這類他親身遇過的痛點，先講現象再講原因",
-        "note": null
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "「Muse 變笨了」的感覺，可能不是模型退步，而是自己的記憶檔和 AGENTS.md 寫得太長、內容互相矛盾。作者建議定期清理，從只會加改成會減。",
+        "why": "把常見的抱怨拆成自己可以檢查的原因（C1、C2），角度反直覺（C4），並引用官方最佳實踐佐證（CLAUDE.md 建議 200 行內）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 90,
+        "learn": [
+          "檢查自己的記憶檔和 AGENTS.md 有沒有互相矛盾的規則",
+          "把規則檔控制在 200 行內（CLAUDE.md 的官方建議）",
+          "定期刪減規則，不要只增加",
+          "覺得 AI 變笨時，先檢查自己給的上下文，再懷疑模型"
+        ],
+        "limit": null
       },
       {
         "rank": 2,
@@ -34,14 +62,38 @@
         "datetime": "2026-11-15 00:33",
         "language": "英文",
         "is_article": false,
-        "views": 249891,
-        "likes": 2056,
-        "bookmarks": 2148,
-        "retweets": 116,
-        "point": "用 Fable 5.2 一句提示詞，讓 Claude 在 Blender 寫 Python 做出 2 分鐘 4K 短片，約 4.5 小時，租雲端 GPU 渲染",
-        "why_viral": "成果本身吸睛（完整短片），加上具體拆解清單（5 個角色道具、7 個場景、52 個鏡頭、12,500 行程式），還有「一句提示詞＋花多久」的對比",
-        "how_to_borrow": "他做過 Claude Code 接 Blender MCP 搭場景再導進 Unity，可以用「一句任務 → 花多久 → 拆解做了什麼 → 一個心得」的骨架寫自己的版本（心得要他自己講）",
-        "note": null
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "作者用 Fable 5.2 的一句提示詞，讓 Claude 在 Blender 用 Python 做出 2 分鐘 4K 短片：5 個角色與道具、7 個場景、52 個鏡頭，共約 12,500 行程式，耗時約 4.5 小時，渲染租用雲端 GPU。",
+        "why": "成果和拆解清單都可以驗證（C6），用 agent 平行建場景、雲端平行渲染的做法少見（C4），結構清楚（C5）。",
+        "criteria": [
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 70,
+        "learn": [
+          "讓 Claude 寫 Python 在 Blender 建立角色、場景、鏡頭與動畫",
+          "讓 agent 同時開多個副本平行做場景",
+          "大量影格的渲染可以租雲端 GPU 平行處理",
+          "讓 agent 知道有雲端運算資源可用，它會做得更有野心（作者自己的對照：沒設定 runpod skill 的電腦品質差很多）"
+        ],
+        "limit": "一句提示詞的全文和完整細節在貼文附的連結裡，這次沒有讀到。"
       },
       {
         "rank": 3,
@@ -52,14 +104,33 @@
         "datetime": "2026-11-28 14:29",
         "language": "簡中",
         "is_article": false,
-        "views": 188280,
-        "likes": 2322,
-        "bookmarks": 4228,
-        "retweets": 525,
-        "point": "整理 xAI 團隊公開的 19 份 Grok Bot 官方指南，依入門、銷售、行銷、工程、產品、設計客服招聘法律分篇列清單，並建議從第 02 篇開始",
-        "why_viral": "免費資源清單＋「官方自己怎麼用」的權威感，書籤數是這次前 10 裡最高的；結尾「建議收藏」推了收藏動作",
-        "how_to_borrow": "清單型整理適合收藏。但他的規則不索求互動，所以結尾不要寫「建議收藏」。可以改成「我自己從第 X 篇開始看」這種個人切入",
-        "note": null
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "整理 xAI 團隊公開的 19 份 Grok Bot 官方指南，依入門、銷售、行銷、工程、產品、設計客服招聘法律分篇列出清單，建議從第 02 篇開始。",
+        "why": "每項都有名稱和主題，依職能分類清楚（C5），涵蓋很多工作場景（C3），指向目前仍可用的官方資源（C7）。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 65,
+        "learn": [
+          "先讀第 02 篇，依序建立郵件、日程、每日簡報、統籌協調四個助理",
+          "要做某個職能時，直接找對應篇章（銷售、行銷、工程、產品…）",
+          "複製指南附的提示詞，再改成自己的流程"
+        ],
+        "limit": "清單只有標題和連結，19 份指南沒有逐篇讀；開頭語氣誇張、結尾有收藏呼籲（C6 最多 1 分）。"
       },
       {
         "rank": 4,
@@ -70,14 +141,37 @@
         "datetime": "2026-11-15 13:18",
         "language": "簡中",
         "is_article": false,
-        "views": 157960,
-        "likes": 1214,
-        "bookmarks": 1793,
-        "retweets": 158,
-        "point": "整理 Lauren Tan 在 AI Engineer 大會的演講要點：把每次糾正寫成 lint 規則、保持程式庫乾淨、禁掉容易用錯的功能和大多數註解、讓 AI 自己跑起來驗證",
-        "why_viral": "演講重點整理成 8 條編號清單，每條都是可直接照做的做法，最後附結果數字（上個月合併 1.1 萬個 PR，撤回約 0.5%）",
-        "how_to_borrow": "適合長文。用 spec-driven development 的經驗，寫「我怎麼讓 AI 少寫爛程式」的編號清單",
-        "note": null
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "整理 Lauren Tan 在 AI Engineer 大會的演講，共 8 條：把每次糾正寫成 lint 規則、保持程式庫乾淨、禁掉容易用錯的功能和大多數註解、讓 AI 自己跑起來驗證。",
+        "why": "8 條編號清單每條都能照做（C1、C2、C5），註明演講來源並附結果可供查核（C6）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "每次糾正 AI，就把糾正寫成 lint 規則，讓同樣的錯不再出現",
+          "保持程式庫乾淨，禁掉容易用錯的功能",
+          "讓 AI 自己把程式跑起來驗證結果"
+        ],
+        "limit": null
       },
       {
         "rank": 5,
@@ -88,14 +182,20 @@
         "datetime": "2026-11-22 23:37",
         "language": "簡中",
         "is_article": false,
-        "views": 147548,
-        "likes": 1872,
-        "bookmarks": 2745,
-        "retweets": 256,
-        "point": "朋友今年做了 20 多部 AI 短劇，工作流裡整合一個「漫劇老李 AIGC 創作全流程 Skill」，分鏡做得好、抽卡成功率提升",
-        "why_viral": "用真實案例和成果數字開頭（20 多部、播放超 5,000 萬），再點出一個多數人沒聽過的工具，帶點「隔行如隔山」的發現感",
-        "how_to_borrow": "「聽說 → 去查 → 發現」的三段式，適合介紹他實際用過的工具或 Skill。數字只能用他真的有的",
-        "note": null
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "作者轉述朋友今年做了 20 多部 AI 短劇，工作流裡整合了「漫劇老李 AIGC 創作全流程 Skill」，分鏡做得好，抽卡成功率提升；Skill 位址放在留言區。",
+        "why": "點出 AI 短劇有專用的分鏡 Skill 可以試（C4），是一條可以追的工具線索。",
+        "criteria": [],
+        "score": 28,
+        "learn": [
+          "知道 AI 短劇有專用的全流程 Skill（漫劇老李 AIGC 創作全流程 Skill）",
+          "分鏡的品質會影響「抽卡」的成功率",
+          "到作者留言區找 Skill 位址，自己評估再用"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G2、G3。內容是轉述朋友的經驗，沒有步驟、提示詞或設定，Skill 位址在留言區，這次沒有讀到。"
       },
       {
         "rank": 6,
@@ -106,14 +206,28 @@
         "datetime": "2026-11-15 11:15",
         "language": "英文",
         "is_article": false,
-        "views": 126067,
-        "likes": 2347,
-        "bookmarks": 1512,
-        "retweets": 115,
-        "point": "只用兩個提示詞，用 fx＋Gemini Argon 做出純 Web Components 的介面，agent 直接沿用 UI SDK 裡 14 種行為",
-        "why_viral": "開頭一句興奮的體驗＋「兩個提示詞」這個很少的投入，對比做出來的完整度，附上原始來源",
-        "how_to_borrow": "前端背景可以用「少量提示詞 → 完整 UI」的對比，寫他用 spec 讓 Claude Design 或 Opus 做 UI 的經驗",
-        "note": null
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "作者用 fx 加 Gemini Argon，兩個提示詞做出純 Web Components、不用框架的介面；agent 直接沿用 UI SDK 的 14 種行為，包含視窗縮放、拖曳、選單 hover 切換、10 段 EQ 滑桿、快捷鍵、ARIA 和 WebMCP agent 控制。",
+        "why": "讓人看到 UI SDK 搭配 agent 能做到的完整度，成果有影片與原始碼連結可驗證（C6、C7）。",
+        "criteria": [
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 48,
+        "learn": [
+          "把常用的介面行為封裝進 UI SDK，讓 agent 直接沿用而不是重寫",
+          "無障礙（ARIA）和 agent 控制（WebMCP）也可以交給 agent 一起處理"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G2。貼文只列出成果，兩個提示詞沒有寫在文字裡，原始碼在連結中，這次沒有讀到。"
       },
       {
         "rank": 7,
@@ -124,14 +238,45 @@
         "datetime": "2026-11-25 18:04",
         "language": "簡中",
         "is_article": true,
-        "views": 82375,
-        "likes": 345,
-        "bookmarks": 583,
-        "retweets": 45,
-        "point": "透過 LibTV MCP 把 MAGI-2 影片模型和 Google Neon 結合，跑通「影片轉網頁程式碼」和「程式碼轉影片」兩套內容生產流程，並打包成 Skill",
-        "why_viral": "X Article 長文，標題直接寫「雙向玩法（附 Skill）」；正文有多個基礎測試、兩個玩法的步驟和截圖，最後附可安裝的 Skill",
-        "how_to_borrow": "X Articles 長文＋「附可直接用的東西」適合主文。可以寫他的 Blender→Unity 流程，附上 spec 或 Skill",
-        "note": "同作者 11-25 18:06 另有一則同題短推（https://x.com/op7418/status/2125531570622828617，曝光 64,676），這裡取長文版"
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "X Article 長文：透過 LibTV MCP 把 MAGI-2 影片模型和 Google Neon 結合，跑通「影片轉網頁程式碼」和「程式碼轉影片」兩套內容生產流程，並打包成 Skill。",
+        "why": "長文有基礎測試、兩個玩法的步驟和截圖（C1、C2、C6），並附可安裝的 Skill，玩法少見（C4）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "用 MCP 把影片模型接進自己的工作流",
+          "兩個方向的流程：影片轉網頁程式碼、程式碼轉影片",
+          "把跑通的流程打包成 Skill，之後重複使用"
+        ],
+        "limit": "同作者同日另有一則同題短推，沒有重複收錄。"
       },
       {
         "rank": 8,
@@ -142,14 +287,37 @@
         "datetime": "2026-11-07 20:01",
         "language": "日文",
         "is_article": false,
-        "views": 68015,
-        "likes": 106,
-        "bookmarks": 105,
-        "retweets": 10,
-        "point": "只交代 Muse，就做出繞大阪城一圈的 30 秒空拍影片；整理原作者放在留言的三步驟做法",
-        "why_viral": "成果影片＋三步驟流程（用 PLATEAU 3D 都市資料在 Blender 做靜態圖 → 三種鏡頭各做一段 → 用上一段最後一格接成一支），並點出「換地方也能直接用」",
-        "how_to_borrow": "他之前不知道 Blender 能剪影片，之後用 Claude Code 接 Blender MCP。可以用「三步驟流程」寫他自己的 3D 或影片實驗",
-        "note": null
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "只交代 Muse，就做出繞大阪城一圈的 30 秒空拍影片；作者整理了原作者放在留言的三步驟做法。",
+        "why": "三個步驟可以照做（C1、C2），用公開的 3D 都市資料，換地點也能重用（C3），做法少見（C4）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 83,
+        "learn": [
+          "用 PLATEAU 3D 都市資料在 Blender 先做靜態圖",
+          "三種鏡頭各做一段",
+          "用上一段的最後一格當下一段的起點，接成一支影片"
+        ],
+        "limit": "做法來自原作者放在留言的說明，由本貼文作者整理，沒有逐字提示詞。"
       },
       {
         "rank": 9,
@@ -160,14 +328,33 @@
         "datetime": "2026-11-20 14:41",
         "language": "簡中",
         "is_article": false,
-        "views": 61314,
-        "likes": 542,
-        "bookmarks": 846,
-        "retweets": 76,
-        "point": "對照 Lauren Tan 的自動化入門指南，說明自己不同的做法：重點放在目標和驗收，流程是「目標 → 驗收 → 改進」，再讓 agent 把最佳實踐沉澱成 Skill、把教訓記進 lessons.md",
-        "why_viral": "先擺出別人的方法，再講「我跟她不一樣的地方」，形成對比；後面用編號和循環圖的概念展開，有自己的實例（新聞發布自動化、逆向任務）",
-        "how_to_borrow": "對比別人的方法、講自己的版本，很適合他的 SDD 心得（Fable 會追問到底要什麼、spec 存成檔案）。他的看法要他自己說",
-        "note": null
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "對照 Lauren Tan 的自動化入門指南，說明自己不同的做法：重點放在目標和驗收，流程是「目標 → 驗收 → 改進」，並讓 agent 把最佳實踐沉澱成 Skill、把教訓記進 lessons.md。",
+        "why": "流程有編號和循環，可以直接套用（C1、C5），並附作者自己的實例（新聞發布自動化、逆向任務）（C6）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          }
+        ],
+        "score": 75,
+        "learn": [
+          "先定義目標和驗收標準，再讓 agent 動手",
+          "讓 agent 把有效的做法寫成 Skill",
+          "把失敗的教訓記進 lessons.md，下一輪就能避開"
+        ],
+        "limit": null
       },
       {
         "rank": 10,
@@ -178,14 +365,20 @@
         "datetime": "2026-11-15 13:55",
         "language": "簡中",
         "is_article": false,
-        "views": 57308,
-        "likes": 680,
-        "bookmarks": 846,
-        "retweets": 92,
-        "point": "本地部署 Minimax H3 做數字人，把成本壓低，並列出聲線、人物、影片各自用的工具",
-        "why_viral": "成本對比（以前用雲端貴很多，改成本地部署後便宜很多）＋三段式工具清單＋預告「下週公開全部流程」",
-        "how_to_borrow": "「以前 vs 現在」的對比開頭。但不要放私人費用或用量細節",
-        "note": "內文有成本金額，這裡不轉述"
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "作者本地部署 Minimax H3 做數字人，聲線用 Index tts2 複刻並用 Fish audio 調整情緒參數，人物由 Midjourney 融合生成，影片由本地的 Minimax H3 製作；完整流程預告下週公開。",
+        "why": "列出數字人三個階段（聲線、人物、影片）各用的工具，是可以研究的起點（C4）。",
+        "criteria": [],
+        "score": 40,
+        "learn": [
+          "數字人可以拆成聲線、人物、影片三段，各自選工具",
+          "聲線先複刻，再固定情緒參數後用本地工具生成",
+          "作者的做法是把影片模型改成本地部署"
+        ],
+        "limit": "依規格書 v1 重新檢視：未入選門檻。總分 40（未達 60），C2 為 0：完整流程尚未公開，沒有步驟與設定。作者提到的成本比較不在此轉述。"
       }
     ]
   },
@@ -195,7 +388,7 @@
     "title": "2026-12-10 ～ 2026-12-12 熱門 AI 應用文章 Top 10",
     "start": "2026-12-10",
     "end": "2026-12-12",
-    "summary": "這一期的 AI 應用爆文，最多的是「可以直接拿走用的東西」：提示詞清單、免費資源清單、工具組合、編號流程，所以書籤數常常接近甚至超過讚數。另一個共同點是開頭先給結果或點出落差，例如「明天的簡報還是空白」「只當聊天用很可惜」「工程師不寫提示詞」，再補上做法。日文的實用教學表現特別突出，第 1 名就是一篇 PowerPoint Copilot 的長文教學。",
+    "summary": "這一期照規格書 v1 重新檢視後，真正符合入選條件的只有 3 則：PowerPoint Copilot 的長文教學、一份分官方與社群的 Claude Code repo 清單，以及用 Codex 做動態影片的 7 步驟流程。其他 7 則的做法在圖片、影片、連結或串文裡，或內容只有結果與引言，這次沒有讀到可以驗證的做法，只能當線索。原本的 10 則名單沒有替換。",
     "posts": [
       {
         "rank": 1,
@@ -206,14 +399,38 @@
         "datetime": "2026-12-12 11:17",
         "language": "日文",
         "is_article": true,
-        "views": 592781,
-        "likes": 1366,
-        "bookmarks": 2098,
-        "retweets": 80,
-        "point": "X Article〈PowerPointのCopilot完全入門 | 資料を作る頼み方10選〉，整理 PowerPoint 裡 Copilot 能做的事、11 月新增功能、開啟步驟，再依「從零做」「用手上資料做」「調整外觀」「發表前」分組列出 10 種請它做簡報的說法",
-        "why_viral": "切中上班族天天要做簡報的痛點，開頭用「明天開會的資料還是空白嗎」帶入；「完全入門＋10 選」讓人覺得一篇就能上手，書籤數是本期最高",
-        "how_to_borrow": "長文教學用「一個常見痛點開頭 → 能做什麼 → 步驟 → 依情境分組的說法清單 → 使用前要注意的事」的結構。他用 spec 讓 Claude Design 或 Opus 做 UI 的經驗，也能寫成這種「怎麼開口請 AI 做」的清單",
-        "note": null
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A2",
+        "subcategory_name": "提示詞與技巧",
+        "summary": "X Article〈PowerPointのCopilot完全入門〉：說明 PowerPoint 的 Copilot 能做的 4 類事、11 月新增的 3 項功能、誰能使用，以及用 Copilot Chat 做新簡報的 6 個步驟。",
+        "why": "步驟具體可照做（C1），涵蓋天天要做簡報的場景（C3），結構清楚（C5），針對 2026 年 10～11 月的目前功能（C7）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 78,
+        "learn": [
+          "照 6 個步驟：開新簡報、開 Copilot Chat、選模型、選品牌套件、寫需求、回答它的追問",
+          "把 Word 的標題樣式設好，Copilot 比較容易抓出章節",
+          "先開公司範本再請它做，成品會沿用範本設計",
+          "發表前用 Copilot 的「簡報審閱」「準備提問」技能，並自己確認數字、日期、人名"
+        ],
+        "limit": "文中依情境分組的 10 種請託說法，原文在 X Article 的版面元素裡，API 回傳的純文字沒有帶到，這次沒有讀到。文末附作者自家顧問服務簡介，判斷為全文主體是教學，沒有淘汰（C6 最多 1 分）。"
       },
       {
         "rank": 2,
@@ -224,14 +441,24 @@
         "datetime": "2026-12-12 02:21",
         "language": "英文",
         "is_article": false,
-        "views": 458228,
-        "likes": 2316,
-        "bookmarks": 4783,
-        "retweets": 141,
-        "point": "示範用 Wan 3.0 Prime 和 Seedream 5.5 做超寫實的 AI 健身網紅，附免費工作流程和可複製的提示詞或 Claude Skill，步驟只有兩步",
-        "why_viral": "成品本身吸睛，開頭直接給結果；「兩步驟＋免費工作流程＋可直接用的 Skill」把門檻講得很低，書籤數是本期最高",
-        "how_to_borrow": "「成品 → 用了什麼工具 → 步驟很少 → 附可直接用的東西」的骨架，適合寫他的 Blender→Unity 流程。結尾放免費資源連結可以，但不要寫「follow me」這類索求互動",
-        "note": null
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "作者示範用 Wan 3.0 Prime 和 Seedream 5.5 做擬真的 AI 健身網紅，貼文只寫兩步：取得免費工作流程，然後複製提示詞或使用 Claude Skill。",
+        "why": "點名了兩個目前的影像工具組合（C7），把流程縮成兩步，門檻描述得很清楚。",
+        "criteria": [
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 53,
+        "learn": [
+          "知道可以用 Wan 3.0 Prime 搭配 Seedream 5.5 做擬真人物影像",
+          "流程結構是「取得現成工作流程 → 套用提示詞或 Skill」"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G3。工作流程、提示詞和 Skill 都在連結裡，這次沒有讀到；總分 53（未達 60）。貼文裡的成本宣稱不在此轉述。"
       },
       {
         "rank": 3,
@@ -242,14 +469,34 @@
         "datetime": "2026-12-11 12:53",
         "language": "日文",
         "is_article": false,
-        "views": 107038,
-        "likes": 776,
-        "bookmarks": 1054,
-        "retweets": 73,
-        "point": "把 Anthropic 在 GitHub 公開的官方 repo 和社群做的擴充工具組合起來，讓 Claude Code 變成自己的「第二大腦」，強調全部免費",
-        "why_viral": "短文只寫概念和好處，具體清單放在附圖或連結；「第二大腦」這個比喻好記，「全部免費」加上收藏誘因，書籤數高",
-        "how_to_borrow": "用一個好記的比喻包裝工具組合。不過原文有「保存しておいてほしい」，他的規則不索求互動，借用時不要加這句",
-        "note": "正文很短，具體的 repo 清單應該在附圖或連結裡，這次沒有讀到圖片內容"
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "列出 7 個把 Claude Code 變成自己 AI 作業環境的 repo：Anthropic 官方 3 個（claude-code、claude-cookbooks、skills）和社群 4 個（awesome-claude-code-subagents、crewAI、LangGraph、modelcontextprotocol/servers），每個附一句用途。",
+        "why": "每個項目都有名稱和用途，分官方與社群兩組，結構清楚（C3、C5），涵蓋 subagent、Skill、MCP 等目前的做法（C7）。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 65,
+        "learn": [
+          "用官方 skills repo 讓 Claude 處理 PDF、Word、Excel、簡報",
+          "把專門的 subagent 放進 .claude/agents，組成自己的 AI 團隊",
+          "用 modelcontextprotocol/servers 讓 AI 能操作檔案、取得資料",
+          "用 crewAI 或 LangGraph 處理多 agent 協作與長流程"
+        ],
+        "limit": "開頭有「請務必收藏」的呼籲（C6 最多 1 分），文末導向作者另一篇文章，沒有讀。"
       },
       {
         "rank": 4,
@@ -260,14 +507,24 @@
         "datetime": "2026-12-12 11:51",
         "language": "日文",
         "is_article": false,
-        "views": 70676,
-        "likes": 286,
-        "bookmarks": 507,
-        "retweets": 17,
-        "point": "說只把 Claude 當聊天 AI 用很可惜，附一段可以貼給 Claude Fable 5.2 的提示詞",
-        "why_viral": "「只當聊天用很可惜」點出多數人的用法落差，再給一個「今晚就能貼上試」的提示詞，門檻低",
-        "how_to_borrow": "「多數人只用到 A，其實可以做到 B」的開頭，接一個可以直接拿去用的提示詞或 spec 片段",
-        "note": "提示詞內容在附圖或連結裡，這次沒有讀到"
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A2",
+        "subcategory_name": "提示詞與技巧",
+        "summary": "作者說只把 Claude 當聊天 AI 很可惜，建議把一段提示詞貼給 Claude Fable 5.2，用約 10 分鐘設計 3～5 個 AI agent、各自的角色與專用提示詞、彼此的協作、記憶共享，以及 7 天上線路線圖。",
+        "why": "點出「用一個提示詞讓 AI 規劃自己的 agent 團隊」的用法（C4）。",
+        "criteria": [
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 23,
+        "learn": [
+          "可以請 AI 規劃 agent 團隊：角色、專用提示詞、協作方式、記憶共享、7 天路線圖",
+          "這五項可以當作自己設計 agent 團隊的檢查清單"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G3。提示詞全文在附圖，這次沒有讀到；總分 23（未達 60）。結尾有收藏呼籲。"
       },
       {
         "rank": 5,
@@ -278,14 +535,25 @@
         "datetime": "2026-12-11 09:31",
         "language": "英文",
         "is_article": false,
-        "views": 67273,
-        "likes": 538,
-        "bookmarks": 1191,
-        "retweets": 98,
-        "point": "引用 Eric Schmidt 談做 agentic AI 事業的說法，接著列出約 28 個免費的 Claude Code、Agent SDK、Skills、MCP 官方資源與課程連結",
-        "why_viral": "借名人引言開頭，再給一份很長的免費資源清單，書籤數高；同一套文字 @hey_siam_mahmud 在 12-10 也發過（曝光 43,433）",
-        "how_to_borrow": "免費資源清單適合收藏。但這類貼文結尾常寫「Bookmark this」「Follow me」，他的規則不索求互動，借用時要拿掉",
-        "note": "同一作者或同一套模板的內容重複出現，這裡取曝光較高的 @AbirOnAI 版本"
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "引用 Eric Schmidt 談創業的說法後，列出多個免費的 Claude Code、Agent SDK、Skills、Hooks、subagents、Memory 官方資源與課程連結，每項附一句用途。",
+        "why": "清單指向官方入門、最佳實踐、Agent SDK、Skills、Hooks 等主題，可以當作學習路線（C7）。",
+        "criteria": [
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 40,
+        "learn": [
+          "從 Claude Code 官方入門和最佳實踐開始",
+          "依序看 Agent SDK、Skills、Hooks、subagents、Memory 的官方文件",
+          "想動手練習，可以看 Claude Code in action 實作課程"
+        ],
+        "limit": "依規格書 v1 重新檢視：未入選門檻。總分 40（未達 60）：開頭用名人的賺錢說法、結尾「Bookmark this」，清單只有名稱與一句用途，沒有自己的做法，同一套文字也被其他帳號發過（G10）。"
       },
       {
         "rank": 6,
@@ -296,14 +564,29 @@
         "datetime": "2026-12-11 18:05",
         "language": "英文",
         "is_article": false,
-        "views": 63285,
-        "likes": 620,
-        "bookmarks": 473,
-        "retweets": 59,
-        "point": "把 Claude Code 背後的 Claude 換成在本機跑的 15B 模型 MiniCPM5，不用獨立顯示卡、不用雲端推論，用一台 16GB 的 Windows 筆電就能跑，並附上重現設定的方法",
-        "why_viral": "「換掉 Claude」這個有點意外的做法，加上三個「不用」的條件，讓一般筆電使用者也覺得做得到",
-        "how_to_borrow": "「我把 A 換成 B」＋列出省下的條件，適合寫工具替換的實測。他的規則不放具體費用，借用時不要強調金額",
-        "note": "設定步驟在連結裡，正文沒有展開"
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A1",
+        "subcategory_name": "工具與實測",
+        "summary": "作者把 Claude Code 背後的 Claude 換成在本機跑的 15B 模型 MiniCPM5（OpenBMB），不用獨立顯示卡、不用雲端推論，一台 16GB 的 Windows 筆電就能跑，並附連結說明如何重現。",
+        "why": "「把 Claude Code 換成本機模型」的做法少見（C4），而且針對目前的模型版本（C7）。",
+        "criteria": [
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 45,
+        "learn": [
+          "知道 Claude Code 可以改接本機模型",
+          "可以試 OpenBMB 的 MiniCPM5（作者另一則貼文提到它是 MoE 架構，總共 15B 參數）",
+          "作者的環境是沒有獨立顯卡的 16GB Windows 筆電"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G3。重現設定在連結的串文裡，這次沒有讀到；總分 45（未達 60）。"
       },
       {
         "rank": 7,
@@ -314,14 +597,34 @@
         "datetime": "2026-12-11 20:10",
         "language": "英文",
         "is_article": false,
-        "views": 42929,
-        "likes": 273,
-        "bookmarks": 565,
-        "retweets": 44,
-        "point": "說 Anthropic 工程師不寫提示詞，而是載入「第二大腦」；他們把自己的設定放到 GitHub，可以免費複製，不用每次從空白對話重新開始",
-        "why_viral": "「工程師不寫提示詞」的反差開頭，加上「大多數人還在從零開始打字」的對比，再給可以免費複製的設定",
-        "how_to_borrow": "「高手不是這樣做的」反差開頭，接自己把 spec 存成檔案再交給 AI 的做法",
-        "note": "文字在連結前被截斷，後半段內容應該在附圖裡，這次沒有讀到"
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "列出 7 個 Anthropic 官方 repo（claude-code-playground、skills、claude-plugins-official、launch-your-agent、knowledge-work-plugins、claude-quickstarts、prompt-eng-interactive-tutorial）並說明用途，主張先載入技能、外掛和設定，不要從空白對話開始。",
+        "why": "每個 repo 都有名稱和白話用途，名詞有解釋（C3、C5）。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 53,
+        "learn": [
+          "先載入 skills、外掛和設定再開始工作，不要從空白對話開始",
+          "從 claude-code-playground 複製一套範例設定當起點",
+          "用 prompt-eng-interactive-tutorial 練習提示詞寫法",
+          "拿 claude-quickstarts 的範例改成自己的"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G7。「Anthropic 工程師不寫提示詞」沒有來源可驗證，總分 53（未達 60），內容也和同期 @claudecode84 的 repo 清單高度重疊。"
       },
       {
         "rank": 8,
@@ -332,14 +635,28 @@
         "datetime": "2026-12-11 17:04",
         "language": "日文",
         "is_article": false,
-        "views": 28738,
-        "likes": 449,
-        "bookmarks": 437,
-        "retweets": 38,
-        "point": "Skill、MCP、Subagent、Worktree、Hook 這些常見名詞背後怎麼運作不容易想像，把 Claude Code、Antigravity、Codex 共通的 12 個概念依「準備 → 並列 → 安全 → 持續」的開發順序排好，做成可以用動態畫面比較的影片，附早見表",
-        "why_viral": "挑大家常看到卻講不清楚的名詞，用動態畫面讓人「看到運作」，再附一張早見表方便收藏",
-        "how_to_borrow": "前端背景適合做「把抽象概念視覺化」的內容，例如用圖或動態示範 MCP、spec 檔在流程裡的位置",
-        "note": null
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "作者把 Claude Code、Antigravity、Codex 共通的 12 個概念（包含 Skill、MCP、Subagent、Worktree、Hook）依「準備 → 並列 → 安全 → 持續」的開發順序排好，做成動態影片，早見表附在貼文下方。",
+        "why": "把抽象名詞依開發順序整理成架構，條理清楚（C5）。",
+        "criteria": [
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 38,
+        "learn": [
+          "用「準備 → 並列 → 安全 → 持續」的順序理解 agent 開發工具",
+          "知道 Claude Code、Antigravity、Codex 有共通的概念（Skill、MCP、Subagent、Worktree、Hook）"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G3。12 個概念的內容在影片和早見表圖裡，文字只點名 5 個，這次沒有讀到影片；總分 38（未達 60）。"
       },
       {
         "rank": 9,
@@ -350,14 +667,42 @@
         "datetime": "2026-12-12 18:23",
         "language": "日文",
         "is_article": false,
-        "views": 28485,
-        "likes": 308,
-        "bookmarks": 499,
-        "retweets": 33,
-        "point": "分享用 GPT-6.3 Astra 做動態影片的 7 步驟提示詞：先寫分鏡並等確認、先出靜態方向稿讓人挑、把顏色字體等集中到 tokens.ts、每個鏡頭分開做、用 /goal 反覆對齊分鏡、用每 0.5 秒截圖檢查、最多重看 3 次；作者認為最關鍵的是「日誌漂亮不代表有證據，要看畫面像素」",
-        "why_viral": "接上 GPT-6.3 Astra 剛發布、大家都在試「不用影片生成模型、用程式做影片」的熱潮，給一套編號清楚、可以直接照做的流程，書籤數高於讚數",
-        "how_to_borrow": "編號步驟＋一句自己的心得，很適合寫他用 Claude Code 接 Blender MCP 的流程。心得要他自己說",
-        "note": null
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "分享用 GPT-6.3 Astra 在 Codex 裡做動態影片的 7 步驟提示詞：先寫分鏡並等確認、先出靜態方向稿讓人挑、把顏色字體集中到 tokens.ts、每個鏡頭分開做、用 /goal 對齊分鏡、用 0.5 秒截圖檢查、最多重看 3 次。",
+        "why": "7 個步驟完整寫在文字裡，可以直接照做（C1、C2），有分鏡、驗收和次數上限的結構（C5），「看畫面像素，不看日誌」的驗收做法少見（C4），針對目前版本（C7）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "先寫 STORYBOARD.md 分鏡，等人確認再動手",
+          "先出 3 個方向、各 3 張關鍵靜態圖，由人挑一個",
+          "顏色、字體、緩動、長度集中放 tokens.ts，不讓 AI 自己亂加顏色",
+          "每個鏡頭用獨立的 thread 和 worktree，完成後用 0.5 秒截圖檢查，最多重看 3 次，超過就回報失敗"
+        ],
+        "limit": "完整提示詞和日文翻譯放在作者的串文裡，這次只讀到貼文本文的 7 步驟。"
       },
       {
         "rank": 10,
@@ -368,14 +713,28 @@
         "datetime": "2026-12-10 23:20",
         "language": "英文",
         "is_article": false,
-        "views": 26423,
-        "likes": 157,
-        "bookmarks": 126,
-        "retweets": 22,
-        "point": "拿自己的一篇部落格文章試 Canva 新的 AI 助理 Cora，它把文章變成 5 則 Instagram 貼文、2 份 Reel 腳本和 1 串 X 串文，內容都能再編輯，也維持品牌風格，作者覺得省了不少時間",
-        "why_viral": "新功能剛推出就有人實測，用「一篇文章 → 變成幾樣東西」的具體產出數字說明效果，附截圖",
-        "how_to_borrow": "「拿自己的一份素材去試新工具 → 列出產出 → 一句感受」的短實測格式，適合寫他試用新功能的心得",
-        "note": null
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "作者拿自己的一篇部落格文章試 Canva 新的 AI 助理 Cora，Cora 把它變成 5 則 Instagram 貼文、2 份 Reel 腳本和 1 串 X 串文，內容可以再編輯，品牌風格也維持。",
+        "why": "展示「一份素材變多平台內容」的用法，對常做內容的人有實際幫助（C3），工具是剛推出的功能（C7）。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 50,
+        "learn": [
+          "用自己的一篇長文當素材，請工具一次產出多個平台的版本",
+          "產出後仍要自己編輯，並確認品牌風格一致"
+        ],
+        "limit": "依規格書 v1 重新檢視：未通過 G2。貼文只有結果和感想，沒有操作步驟或提示詞；總分 50（未達 60）。"
       }
     ]
   }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>X 熱門 AI 應用文章 Top 10</title>
-  <meta name="description" content="X 上熱門 AI 應用貼文的分期整理：曝光、讚、書籤、為什麼會紅，以及可以借用的格式。">
+  <meta name="description" content="給想把 AI 用在真實工作與生活的開發人員：精選 X 上的 AI 文章，每篇有簡單總結、為什麼入選、可以學到什麼。">
   <meta name="color-scheme" content="light dark">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f4a3c'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' fill='%23f6f4ef' text-anchor='middle'%3E10%3C/text%3E%3C/svg%3E">
@@ -14,17 +14,18 @@
   <a class="skip" href="#results">跳到結果</a>
   <header class="site-head">
     <div class="wrap">
-      <p class="eyebrow">X 熱門貼文整理</p>
+      <p class="eyebrow">給想動手用 AI 的開發人員</p>
       <h1>熱門 AI 應用文章 Top 10</h1>
-      <p class="lede">每期從 X 挑出最熱門的 AI 應用貼文，整理重點、為什麼會紅，以及可以借用的寫法。數字是整理當下讀到的累計值。</p>
+      <p class="lede">每期從 X 挑出真的好用的 AI 文章，聚焦兩件事：<strong>A 如何更好地用 AI</strong>（工具、技巧、工作流）和 <strong>B AI 還能怎麼應用</strong>（行銷、遊戲、設計）。每篇都寫清楚簡單總結、為什麼入選、可以學到什麼。</p>
+      <p class="spec-link"><a href="https://github.com/xdkillyou/x-ai-article/blob/main/docs/selection-spec.md" target="_blank" rel="noopener noreferrer">查看入選規格書<span class="sr-only">（另開新分頁）</span></a>：入選的判斷準則一條一條列在裡面。</p>
     </div>
   </header>
 
   <main class="wrap">
-    <form class="controls" id="controls" role="search" aria-label="篩選與排序">
+    <form class="controls" id="controls" role="search" aria-label="篩選">
       <div class="field field-search">
         <label for="q">搜尋</label>
-        <input type="search" id="q" name="q" placeholder="搜尋作者、重點、原因或借法" autocomplete="off" enterkeyhint="search">
+        <input type="search" id="q" name="q" placeholder="搜尋作者、總結、入選原因或學到的東西" autocomplete="off" enterkeyhint="search">
       </div>
       <div class="field">
         <label for="period">期別</label>
@@ -39,14 +40,11 @@
         <select id="author" name="author"><option value="">全部作者</option></select>
       </div>
       <div class="field">
-        <label for="sort">排序</label>
-        <select id="sort" name="sort">
-          <option value="rank">名次（期別新到舊）</option>
-          <option value="views">曝光多到少</option>
-          <option value="likes">讚多到少</option>
-          <option value="bookmarks">書籤多到少</option>
-          <option value="retweets">轉推多到少</option>
-          <option value="date">發文日期新到舊</option>
+        <label for="cat">類別</label>
+        <select id="cat" name="cat">
+          <option value="">全部類別</option>
+          <option value="A">A 用法：如何更好地用 AI</option>
+          <option value="B">B 應用：AI 還能怎麼應用</option>
         </select>
       </div>
       <div class="controls-foot">
@@ -69,7 +67,7 @@
 
   <footer class="site-foot">
     <div class="wrap">
-      <p>原始報告與資料：<a href="https://github.com/xdkillyou/x-ai-article" target="_blank" rel="noopener noreferrer">github.com/xdkillyou/x-ai-article</a></p>
+      <p><a href="https://github.com/xdkillyou/x-ai-article/blob/main/docs/selection-spec.md" target="_blank" rel="noopener noreferrer">入選規格書</a>　·　原始報告與資料：<a href="https://github.com/xdkillyou/x-ai-article" target="_blank" rel="noopener noreferrer">github.com/xdkillyou/x-ai-article</a></p>
     </div>
   </footer>
 
@@ -83,22 +81,21 @@
         </div>
         <span class="period-tag"></span>
       </div>
-      <p class="point"></p>
-      <dl class="metrics"></dl>
-      <div class="details">
-        <details class="why">
-          <summary>為什麼會紅</summary>
-          <p></p>
-        </details>
-        <details class="borrow">
-          <summary>可以怎麼借</summary>
-          <p></p>
-        </details>
-        <details class="note" hidden>
-          <summary>備註</summary>
-          <p></p>
-        </details>
-      </div>
+      <p class="tags"><span class="cat-tag"></span></p>
+      <section class="block block-summary">
+        <h3>簡單總結</h3>
+        <p class="summary-text"></p>
+      </section>
+      <section class="block block-why">
+        <h3>為什麼入選</h3>
+        <p class="why-text"></p>
+        <ul class="chips" aria-label="符合的準則"></ul>
+      </section>
+      <section class="block block-learn">
+        <h3>可以學到什麼</h3>
+        <ul class="learn-list"></ul>
+      </section>
+      <p class="limit" hidden></p>
       <a class="open" target="_blank" rel="noopener noreferrer">在 X 開啟貼文<span class="sr-only">（另開新分頁）</span></a>
     </li>
   </template>

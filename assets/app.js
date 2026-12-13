@@ -1,8 +1,8 @@
 (function () {
   "use strict";
 
-  var DEFAULTS = { q: "", period: "all", lang: "", author: "", sort: "rank" };
-  var SORTS = ["rank", "views", "likes", "bookmarks", "retweets", "date"];
+  var DEFAULTS = { q: "", period: "all", lang: "", author: "", cat: "" };
+  var CATS = ["", "A", "B"];
   var LANG_ORDER = ["簡中", "英文", "日文", "繁中"];
   var periods = [];
   var allPosts = [];
@@ -10,15 +10,10 @@
   var $ = function (id) { return document.getElementById(id); };
   var els = {
     form: $("controls"), q: $("q"), period: $("period"), lang: $("lang"), author: $("author"),
-    sort: $("sort"), count: $("count"), reset: $("reset"), copy: $("copy"),
+    cat: $("cat"), count: $("count"), reset: $("reset"), copy: $("copy"),
     summaries: $("summaries"), cards: $("cards"), empty: $("empty"), error: $("load-error"),
     tpl: $("card-tpl")
   };
-
-  function fmtNum(n) {
-    if (n === null || n === undefined) return null;
-    return Number(n).toLocaleString("en-US");
-  }
 
   function shortRange(p) {
     if (!p.start || !p.end) return p.id;
@@ -31,7 +26,7 @@
     var sp = new URLSearchParams(location.search);
     var st = {};
     Object.keys(DEFAULTS).forEach(function (k) { st[k] = sp.has(k) ? sp.get(k) : DEFAULTS[k]; });
-    if (SORTS.indexOf(st.sort) === -1) st.sort = DEFAULTS.sort;
+    if (CATS.indexOf(st.cat) === -1) st.cat = DEFAULTS.cat;
     return st;
   }
 
@@ -95,30 +90,24 @@
       var found = Array.prototype.find.call(els.author.options, function (o) { return o.value.toLowerCase() === st.author.toLowerCase(); });
       if (found) { els.author.value = found.value; st.author = found.value; } else { st.author = ""; }
     }
-    els.sort.value = st.sort;
+    els.cat.value = st.cat;
   }
 
   function controlsToState() {
-    return { q: els.q.value.trim(), period: els.period.value || "all", lang: els.lang.value, author: els.author.value, sort: els.sort.value };
+    return { q: els.q.value.trim(), period: els.period.value || "all", lang: els.lang.value, author: els.author.value, cat: els.cat.value };
   }
 
   function matches(x, st, terms) {
     if (st.period !== "all" && x._period.id !== st.period) return false;
     if (st.lang && x.language !== st.lang) return false;
+    if (st.cat && x.category !== st.cat) return false;
     if (st.author && (x.author || "").toLowerCase() !== st.author.toLowerCase()) return false;
     if (terms.length) {
-      var hay = [x.author ? "@" + x.author : "", x.point, x.why_viral, x.how_to_borrow, x.note, x.language]
+      var hay = [x.author ? "@" + x.author : "", x.summary, x.why, (x.learn || []).join(" "), x.limit, x.language, x.subcategory_name]
         .filter(Boolean).join(" ").toLowerCase();
       for (var i = 0; i < terms.length; i++) if (hay.indexOf(terms[i]) === -1) return false;
     }
     return true;
-  }
-
-  function cmpNullableDesc(a, b, key) {
-    var va = a[key], vb = b[key];
-    if (va === null || va === undefined) return (vb === null || vb === undefined) ? 0 : 1;
-    if (vb === null || vb === undefined) return -1;
-    return vb - va;
   }
 
   function byPeriodThenRank(a, b) {
@@ -127,17 +116,8 @@
     return (a.rank || 999) - (b.rank || 999);
   }
 
-  function sortPosts(list, sort) {
-    var arr = list.slice();
-    if (sort === "rank") arr.sort(byPeriodThenRank);
-    else if (sort === "date") arr.sort(function (a, b) {
-      var da = a.datetime || a.date || "", db = b.datetime || b.date || "";
-      if (!da) return db ? 1 : 0;
-      if (!db) return -1;
-      return da < db ? 1 : da > db ? -1 : byPeriodThenRank(a, b);
-    });
-    else arr.sort(function (a, b) { return cmpNullableDesc(a, b, sort) || byPeriodThenRank(a, b); });
-    return arr;
+  function sortPosts(list) {
+    return list.slice().sort(byPeriodThenRank);
   }
 
   function renderSummaries(st) {
@@ -170,22 +150,10 @@
     }
   }
 
-  function metric(dl, label, value) {
-    var d = document.createElement("div");
-    var dt = document.createElement("dt");
-    dt.textContent = label;
-    var dd = document.createElement("dd");
-    var f = fmtNum(value);
-    if (f === null) { dd.textContent = "—"; dd.className = "na"; dd.title = "沒有取得數字"; }
-    else dd.textContent = f;
-    d.appendChild(dt); d.appendChild(dd);
-    dl.appendChild(d);
-  }
-
   function renderCard(x, showPeriod) {
     var node = els.tpl.content.firstElementChild.cloneNode(true);
     node.querySelector(".rank").textContent = x.rank !== null && x.rank !== undefined ? String(x.rank) : "–";
-    node.querySelector(".rank").setAttribute("aria-label", "第 " + x.rank + " 名");
+    node.querySelector(".rank").setAttribute("aria-label", "第 " + x.rank + " 篇");
     var author = node.querySelector(".author");
     author.textContent = x.author ? "@" + x.author : "（作者不明）";
     if (x.url) author.href = x.url; else author.removeAttribute("target");
@@ -196,20 +164,32 @@
     node.querySelector(".meta").textContent = meta.join(" · ");
     var tag = node.querySelector(".period-tag");
     if (showPeriod) tag.textContent = shortRange(x._period); else tag.remove();
-    var point = node.querySelector(".point");
-    if (x.point) point.textContent = x.point; else { point.textContent = "（沒有重點摘要）"; point.classList.add("is-missing"); }
-    var dl = node.querySelector(".metrics");
-    metric(dl, "曝光", x.views);
-    metric(dl, "讚", x.likes);
-    metric(dl, "書籤", x.bookmarks);
-    metric(dl, "轉推", x.retweets);
-    function detail(cls, text) {
-      var det = node.querySelector("details." + cls);
-      if (text) { det.querySelector("p").textContent = text; det.hidden = false; } else det.remove();
+    var cat = node.querySelector(".cat-tag");
+    if (x.subcategory) {
+      cat.textContent = x.subcategory + "｜" + (x.subcategory_name || "");
+      cat.classList.add("cat-" + x.category);
+    } else node.querySelector(".tags").remove();
+    function fill(cls, text, fallback) {
+      var el = node.querySelector(cls);
+      if (text) el.textContent = text; else { el.textContent = fallback; el.classList.add("is-missing"); }
     }
-    detail("why", x.why_viral);
-    detail("borrow", x.how_to_borrow);
-    detail("note", x.note);
+    fill(".summary-text", x.summary, "（沒有簡單總結）");
+    fill(".why-text", x.why, "（沒有入選原因）");
+    var chips = node.querySelector(".chips");
+    (x.criteria || []).forEach(function (c) {
+      var li = document.createElement("li");
+      li.textContent = c.code + " " + c.name;
+      chips.appendChild(li);
+    });
+    if (!chips.children.length) chips.remove();
+    var learn = node.querySelector(".learn-list");
+    if (x.learn && x.learn.length) {
+      x.learn.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; learn.appendChild(li); });
+    } else {
+      var li0 = document.createElement("li"); li0.textContent = "（沒有整理）"; li0.className = "is-missing"; learn.appendChild(li0);
+    }
+    var limit = node.querySelector(".limit");
+    if (x.limit) { limit.textContent = "內容限制：" + x.limit; limit.hidden = false; } else limit.remove();
     var open = node.querySelector(".open");
     if (x.url) open.href = x.url; else open.remove();
     return node;
@@ -217,7 +197,7 @@
 
   function render(st) {
     var terms = st.q.toLowerCase().split(/\s+/).filter(Boolean);
-    var list = sortPosts(allPosts.filter(function (x) { return matches(x, st, terms); }), st.sort);
+    var list = sortPosts(allPosts.filter(function (x) { return matches(x, st, terms); }));
     els.cards.textContent = "";
     var frag = document.createDocumentFragment();
     list.forEach(function (x) { frag.appendChild(renderCard(x, st.period === "all" && periods.length > 1)); });
@@ -252,12 +232,12 @@
           clearTimeout(t);
           t = setTimeout(function () { update(true); }, 150);
         });
-        [els.period, els.lang, els.author, els.sort].forEach(function (el) {
+        [els.period, els.lang, els.author, els.cat].forEach(function (el) {
           el.addEventListener("change", function () { update(false); });
         });
         els.form.addEventListener("submit", function (e) { e.preventDefault(); update(true); });
         els.reset.addEventListener("click", function () {
-          els.q.value = ""; els.period.value = "all"; els.lang.value = ""; els.author.value = ""; els.sort.value = "rank";
+          els.q.value = ""; els.period.value = "all"; els.lang.value = ""; els.author.value = ""; els.cat.value = "";
           update(false);
         });
         els.copy.addEventListener("click", function () {
