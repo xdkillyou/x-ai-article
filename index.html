@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 熱門 AI 應用文章 Top 10</title>
+  <meta name="description" content="X 上熱門 AI 應用貼文的分期整理：曝光、讚、書籤、為什麼會紅，以及可以借用的格式。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f4a3c'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' fill='%23f6f4ef' text-anchor='middle'%3E10%3C/text%3E%3C/svg%3E">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results">跳到結果</a>
+  <header class="site-head">
+    <div class="wrap">
+      <p class="eyebrow">X 熱門貼文整理</p>
+      <h1>熱門 AI 應用文章 Top 10</h1>
+      <p class="lede">每期從 X 挑出最熱門的 AI 應用貼文，整理重點、為什麼會紅，以及可以借用的寫法。數字是整理當下讀到的累計值。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form class="controls" id="controls" role="search" aria-label="篩選與排序">
+      <div class="field field-search">
+        <label for="q">搜尋</label>
+        <input type="search" id="q" name="q" placeholder="搜尋作者、重點、原因或借法" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div class="field">
+        <label for="period">期別</label>
+        <select id="period" name="period"><option value="all">全部期別</option></select>
+      </div>
+      <div class="field">
+        <label for="lang">語言</label>
+        <select id="lang" name="lang"><option value="">全部語言</option></select>
+      </div>
+      <div class="field">
+        <label for="author">作者</label>
+        <select id="author" name="author"><option value="">全部作者</option></select>
+      </div>
+      <div class="field">
+        <label for="sort">排序</label>
+        <select id="sort" name="sort">
+          <option value="rank">名次（期別新到舊）</option>
+          <option value="views">曝光多到少</option>
+          <option value="likes">讚多到少</option>
+          <option value="bookmarks">書籤多到少</option>
+          <option value="retweets">轉推多到少</option>
+          <option value="date">發文日期新到舊</option>
+        </select>
+      </div>
+      <div class="controls-foot">
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="controls-actions">
+          <button type="button" class="btn" id="reset">清除篩選</button>
+          <button type="button" class="btn" id="copy">複製篩選連結</button>
+        </div>
+      </div>
+    </form>
+
+    <section id="summaries" class="summaries" aria-label="本期總結"></section>
+
+    <section id="results" class="results" aria-label="貼文列表" tabindex="-1">
+      <ol class="cards" id="cards"></ol>
+      <p class="empty" id="empty" hidden>沒有符合條件的貼文，試試清除篩選。</p>
+      <p class="empty" id="load-error" hidden>資料載入失敗，請稍後再試。</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>原始報告與資料：<a href="https://github.com/xdkillyou/x-ai-article" target="_blank" rel="noopener noreferrer">github.com/xdkillyou/x-ai-article</a></p>
+    </div>
+  </footer>
+
+  <template id="card-tpl">
+    <li class="card">
+      <div class="card-top">
+        <span class="rank"></span>
+        <div class="card-id">
+          <a class="author" target="_blank" rel="noopener noreferrer"></a>
+          <p class="meta"></p>
+        </div>
+        <span class="period-tag"></span>
+      </div>
+      <p class="point"></p>
+      <dl class="metrics"></dl>
+      <div class="details">
+        <details class="why">
+          <summary>為什麼會紅</summary>
+          <p></p>
+        </details>
+        <details class="borrow">
+          <summary>可以怎麼借</summary>
+          <p></p>
+        </details>
+        <details class="note" hidden>
+          <summary>備註</summary>
+          <p></p>
+        </details>
+      </div>
+      <a class="open" target="_blank" rel="noopener noreferrer">在 X 開啟貼文<span class="sr-only">（另開新分頁）</span></a>
+    </li>
+  </template>
+</body>
+</html>
