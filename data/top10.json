@@ -1731,6 +1731,1708 @@
     ]
   },
   {
+    "id": "2026-10-01_to_2026-10-03",
+    "file": "top10/2026-10-01_to_2026-10-03-ai-apps-top10.md",
+    "title": "2026-10-01 ～ 2026-10-03 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-01",
+    "end": "2026-10-03",
+    "summary": "本期只有 2 則通過，A 類 1 則、B 類 1 則：Cloudflare Workers 把錯誤自動交給 coding agent 的設定，以及用 Claude 和 Figma AI 加速產品改版的流程。其他候選多是要人收藏的資源清單、自家產品介紹和一般建議。可以馬上試的是在 Workers 專案開啟 Issues，把重複出現的錯誤接到 coding agent。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "SupersocksIntel",
+        "url": "https://x.com/SupersocksIntel/status/2105336283878826025",
+        "post_id": "2105336283878826025",
+        "date": "2026-10-01",
+        "datetime": "2026-10-01 00:37",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "Cloudflare Workers 內建的 Issues（公開測試版）會把例外、失敗呼叫、5xx 和錯誤日誌歸成同一個問題，再用 Automations 在達到門檻或問題復發時，把堆疊、日誌和版本交給 Claude Code、Cursor、Devin 等 coding agent。附 4 步驟設定。",
+        "why": "設定項目、可接的目的地、觸發條件和限制都寫清楚，可以直接照做（C1、C2、C5），把錯誤自動交給 agent 修是少見的流程（C4），寫明適用的 Wrangler 版本（C7）。沒有作者實測，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "在 Wrangler 設定 observability.issues.enabled = true 後部署",
+          "選擇目的地：Claude Code 的 routine、Cursor 的 webhook 或一般 webhook",
+          "設定達到次數或沉寂後復發的觸發條件，上線前仍要自己審 PR"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "satyamvizually",
+        "url": "https://x.com/satyamvizually/status/2105892881265487913",
+        "post_id": "2105892881265487913",
+        "date": "2026-10-02",
+        "datetime": "2026-10-02 13:29",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "作者分享一週內幫新創改版產品設計的流程：先盤點現有介面並和利害關係人排優先順序，在紙上畫草圖交給 Claude 反覆調整版面，再把選定的版本截圖給 Figma AI 產生介面，最後由人工修飾。",
+        "why": "把 Claude 和 Figma AI 接成一條設計流程，順序清楚（C5），能大幅縮短改版時間（C3）。沒有提示詞，C1、C2 各給 1 分；作者自述實際案例，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 63,
+        "learn": [
+          "先盤點現有介面哪裡好、哪裡不好，再排優先順序",
+          "把手繪草圖交給 Claude 反覆調整版面",
+          "把選定版本的截圖交給 Figma AI 產生介面，再人工修飾"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
+    "id": "2026-10-04_to_2026-10-06",
+    "file": "top10/2026-10-04_to_2026-10-06-ai-apps-top10.md",
+    "title": "2026-10-04 ～ 2026-10-06 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-04",
+    "end": "2026-10-06",
+    "summary": "本期只有 1 則通過，是 B 類：讓 coding agent 直接生成 3D 模型與工程圖的 text-to-cad。本期 A 類候選多是只有功能介紹的 skill 集、多帳號重複貼出的清單，或是推薦特定服務的貼文，都沒有通過門檻。可以馬上試的是在 Claude Code 裝 text-to-cad，請它做一個簡單零件並輸出 STL。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "superdoccimo",
+        "url": "https://x.com/superdoccimo/status/2107322173018824849",
+        "post_id": "2107322173018824849",
+        "date": "2026-10-06",
+        "datetime": "2026-10-06 12:08",
+        "language": "日文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "介紹開源的 text-to-cad：把 CAD 能力加進 Claude Code、Codex 等 coding agent，從指示生成 3D 模型並輸出 STEP、GLB、STL、3MF，還能做可製造性檢查、產生工程圖，並附 Claude Code、Codex、Claude Desktop 的安裝指令。",
+        "why": "三種環境的安裝指令都寫出來，可以直接裝（C1、C2、C5），讓 coding agent 直接做 CAD 是少見的應用（C4），寫明適用版本（C7）。內容依 README 整理，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "用 claude plugin marketplace add earthtojake/text-to-cad 後再安裝外掛",
+          "先裝好 Python 套件管理工具 uv",
+          "請 agent 生成零件後輸出 STL 或 STEP 並做可製造性檢查"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
+    "id": "2026-10-07_to_2026-10-09",
+    "file": "top10/2026-10-07_to_2026-10-09-ai-apps-top10.md",
+    "title": "2026-10-07 ～ 2026-10-09 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-07",
+    "end": "2026-10-09",
+    "summary": "本期 4 則通過，A 類 1 則、B 類 3 則。B 類集中在內容生產：用商品照片做 TikTok 影片、用 Grok Bot 搭行銷工程、用 skill 把小說改成 AI 漫劇；A 類是讓 Codex 記住網站操作路徑的瀏覽器外掛。共通點是把整條流程拆成固定步驟，讓 agent 依序完成並保留可重用的知識。可以馬上試的是先建一個存放品牌規範與寫作 skill 的 repo，讓 bot 共用。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "blune66",
+        "url": "https://x.com/blune66/status/2108096397925073296",
+        "post_id": "2108096397925073296",
+        "date": "2026-10-08",
+        "datetime": "2026-10-08 15:25",
+        "language": "簡中",
+        "is_article": true,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "做跨境電商的作者，用 Codex、Hypit、Codex ImageGen 和 Seedance 2 Mini，把幾張竹製品照片做成面向北美的 TikTok 商品影片，並整理設定、參考影片拆解、場景創作和遇到問題時的修正過程。",
+        "why": "整套流程從工具分工、設定到修正都寫出來，可以照著做（C1、C2、C5），只有商品照片也能做出短影音，對電商很實用（C3），作者實際跑過並坦白遇到的問題（C6）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 95,
+        "learn": [
+          "依「商品實拍、拆解參考、場景圖、生成動作、配樂剪輯、檢查成片」的順序走",
+          "讓 Codex 先決定商品、受眾和取捨，再交給影像與影片模型",
+          "檢查成片有沒有憑空出現的物品、商品變形或裁切太緊"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "shannholmberg",
+        "url": "https://x.com/shannholmberg/status/2108261238618964437",
+        "post_id": "2108261238618964437",
+        "date": "2026-10-09",
+        "datetime": "2026-10-09 02:20",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "作者建議用 Grok Bot 入門行銷工程：先建一個 GitHub repo 存公司策略、客群、品牌規範和寫作 skill，接上 ClickHouse 集中廣告與網站成效，再讓 bot 連上 Search Console、DataForSEO、Google Ads、Meta Ads 等工具。",
+        "why": "把共用知識、成效資料和工具權限分層說明，方法能套用到各種行銷流程（C2、C5），讓 bot 依過去成效決定下一步是少見的做法（C4）。沒有具體提示詞，C1 給 1 分；作者自述做法，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 80,
+        "learn": [
+          "建一個 repo，分資料夾放策略、客群、品牌規範與寫作 skill",
+          "把廣告、網站、搜尋與社群的成效集中到資料倉儲",
+          "依每個流程需要接上 Search Console、DataForSEO 或廣告帳號"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 3,
+        "author": "3three_AI",
+        "url": "https://x.com/3three_AI/status/2108389486816305329",
+        "post_id": "2108389486816305329",
+        "date": "2026-10-09",
+        "datetime": "2026-10-09 10:50",
+        "language": "簡中",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "介紹 GitHub 上的 shuohao-skills：把小說改編成 AI 漫劇拆成 6 個 skill，依序產生大綱、角色與配音提示詞、場景與道具、分集劇本、分鏡圖與 MiniMax H3 影片提示詞，並內建 67 張鏡頭卡。",
+        "why": "6 個步驟與每個 skill 的用途都寫清楚（C2、C5），能省下大量前期準備（C3），用 agent skill 做漫劇是少見的應用（C4）。沒寫安裝指令，C1 給 1 分；內容是專案介紹，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 80,
+        "learn": [
+          "把小說交給 Codex 或 Claude Code，依序跑 6 個 skill",
+          "用 novel-storyboard 產生分鏡圖和影片提示詞",
+          "用內建鏡頭卡處理構圖、運鏡和光線"
+        ],
+        "limit": "repo 連結沒有開啟"
+      },
+      {
+        "rank": 4,
+        "author": "mika_systems",
+        "url": "https://x.com/mika_systems/status/2107502635242709502",
+        "post_id": "2107502635242709502",
+        "date": "2026-10-07",
+        "datetime": "2026-10-07 00:05",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A1",
+        "subcategory_name": "工具與實測",
+        "summary": "介紹一個開源的 Codex 外掛：瀏覽網站時把頁面、操作和導覽路徑存下來，下次執行可以重用。作者引用開發者在 100 個任務上的比較，它比 agent-browser 和 Playwright CLI 完成更多任務、步數也更少。",
+        "why": "有同一模型、同一評分方式下的比較結果（C6），讓 agent 記住網站怎麼操作是少見的做法（C4），能減少重複瀏覽（C3），重點分段清楚（C5）。安裝說明在 repo，C1、C2 各給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          }
+        ],
+        "score": 75,
+        "learn": [
+          "請 Codex 收集 X 書籤，回傳作者、內文和網址",
+          "讓外掛記住導覽路徑，之後的任務直接重用",
+          "需要平行跑時為每個 agent 開獨立的瀏覽器工作階段"
+        ],
+        "limit": "外掛名稱與安裝說明在 repo 連結，這次沒有開啟"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-10_to_2026-10-12",
+    "file": "top10/2026-10-10_to_2026-10-12-ai-apps-top10.md",
+    "title": "2026-10-10 ～ 2026-10-12 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-10",
+    "end": "2026-10-12",
+    "summary": "本期只有 2 則通過，A 類 1 則、B 類 1 則：用免費 AI 工具做自然紀錄片的完整流程，以及從零學 agent 的建議順序。共通點是先把基礎打好再加工具：影片先做角色設定圖，agent 先自己寫迴圈再學框架。可以馬上試的是做影片前先產生一張角色設定圖當所有場景的參考。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "Decoded08",
+        "url": "https://x.com/Decoded08/status/2109616968047514047",
+        "post_id": "2109616968047514047",
+        "date": "2026-10-12",
+        "datetime": "2026-10-12 20:07",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "作者只用免費 AI 工具做出一支 76 秒的蝸牛自然紀錄片：用 Claude 寫 6 句旁白、Gemini 的 Nano Banana 做角色設定圖和 6 個場景、Google Flow 的 Veo 3.1 做動態、Gemini TTS 配旁白，最後用 Claude Code 和 CapCut 剪接。",
+        "why": "每一步都點名工具並附小技巧，可以照著做（C1、C2、C5），用角色設定圖保持畫面一致的做法實用（C4），有作者自己的成品（C6）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "請 Claude 寫 6 句總共約 100 字的旁白，唸出來再刪掉太趕的句子",
+          "先用 Nano Banana 做角色設定圖，當每個場景的參考圖",
+          "把每張場景圖當起始畫面，用 Veo 3.1 做 8 秒的慢速特寫"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "mr_mofun",
+        "url": "https://x.com/mr_mofun/status/2108786380252053827",
+        "post_id": "2108786380252053827",
+        "date": "2026-10-10",
+        "datetime": "2026-10-10 13:07",
+        "language": "簡中",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "從零學 AI agent 的建議順序：先不碰框架，依序學模型加工具、狀態、自己寫一個 agent 迴圈、圍繞模型的確定性流程、驗證、需要時才上 RAG，最後才學編排框架和多 agent。",
+        "why": "學習順序清楚，每一步都說明要學什麼（C2、C5），能幫初學者少走冤枉路（C3），並附一個完整的練習題。沒有附教材或實作成果，C1 給 1 分，C6 給 0 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 65,
+        "learn": [
+          "不用框架，自己寫一次「目標、決定、呼叫工具、觀察、繼續或停止」的迴圈",
+          "替流程加上重試、終止狀態、逾時、權限與人工核准",
+          "做一個收集資訊、產出結構化結果並驗證的小系統當練習"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_to_2026-10-15",
+    "file": "top10/2026-10-13_to_2026-10-15-ai-apps-top10.md",
+    "title": "2026-10-13 ～ 2026-10-15 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-13",
+    "end": "2026-10-15",
+    "summary": "本期 5 則通過，A 類 3 則、B 類 2 則。A 類集中在讓 agent 更可靠、讓團隊共享用法：把失敗變成規則與 hook 的 12 步驟、在團隊間共享 skill、工具清單；B 類是 Kindle 出版的人機分工，以及避免 AI 設計千篇一律的方法。共通點是把個人的經驗固定成規則、skill 或流程，讓下一次不必重來。可以馬上試的是把 agent 最近犯過的一個錯，改寫成一個 hook。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "colerepo",
+        "url": "https://x.com/colerepo/status/2109688831234445648",
+        "post_id": "2109688831234445648",
+        "date": "2026-10-13",
+        "datetime": "2026-10-13 00:53",
+        "language": "英文",
+        "is_article": true,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "長文整理 Harness Engineering 的 12 個步驟：把每次 agent 失敗變成規則或 hook，CLAUDE.md 當地圖而不是手冊、必做的事寫成 hook、用測試結果判斷完成、重複的指示做成 skill、先寫評估再寫 skill，並把執行者和評審分開。",
+        "why": "12 個步驟各有做法與理由，可以逐條套用（C1、C2、C5），解決 agent 一再犯同樣錯誤的痛點（C3），大量引用 Anthropic 文件與工程師的說法並註明出處（C6）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 95,
+        "learn": [
+          "每次 agent 出錯就開一張單，改成規則或 hook",
+          "每次都要發生的事寫成 hook，不要只寫在 CLAUDE.md",
+          "用測試結果定義「完成」，不要相信 agent 自己說做完了"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "shigyo_ai_UT",
+        "url": "https://x.com/shigyo_ai_UT/status/2110369500759748951",
+        "post_id": "2110369500759748951",
+        "date": "2026-10-14",
+        "datetime": "2026-10-14 21:57",
+        "language": "日文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "作者認為公司裡 AI 成果有落差，是因為用法沒有共享。建議依序用 GitHub 放指示與設定、用雲端硬碟放手冊讓 AI 參考，以及在 Claude Team 方案的組織設定上傳 SKILL.md，讓全員自動同步到 Claude Code。",
+        "why": "三種共享方式各有用途，並寫出在組織設定上傳 skill 的位置（C2、C5），能讓團隊不用各自摸索（C3），針對目前功能（C7）。步驟不算完整，C1 給 1 分；作者自述的建議，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 75,
+        "learn": [
+          "把好用的指示和設定放進 GitHub，讓全員用同一份並保留紀錄",
+          "把作業手冊放雲端硬碟，讓 AI 參考",
+          "在 Claude 組織設定的 Plugins & skills 上傳含 SKILL.md 的 zip"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 3,
+        "author": "junpey8",
+        "url": "https://x.com/junpey8/status/2109748441513623990",
+        "post_id": "2109748441513623990",
+        "date": "2026-10-13",
+        "datetime": "2026-10-13 04:50",
+        "language": "日文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "作者整理 Kindle 出版時哪些事交給 Claude Code、哪些自己做：主題、企劃方向、最後潤稿與出版申請自己來，主題發想、讀者輪廓、競品書名目錄與評論分析、標題與文案則交給 Claude Code。",
+        "why": "把出版流程拆成人和 AI 的分工，是少見又具體的應用（C3、C4），分類清楚（C5）。是清單沒有提示詞，C1、C2 各給 1 分；作者自述的做法，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 68,
+        "learn": [
+          "讓 Claude Code 收集並分析競品書的標題、目錄與評論",
+          "請它整理讀者的煩惱與想要的未來",
+          "跟銷售直接相關的決定與最後潤稿自己來"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 4,
+        "author": "dyfwsammy",
+        "url": "https://x.com/dyfwsammy/status/2109677932914287080",
+        "post_id": "2109677932914287080",
+        "date": "2026-10-13",
+        "datetime": "2026-10-13 00:09",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "整理 10 個免費的 GitHub 工具，分成一般人可用和進階 AI 工作流兩類，每個附名稱、一句用途和連結，例如在本機做配音與轉錄的 VoiceStudio、把 PDF 和 Word 轉成可編輯簡報的 ppt-master。",
+        "why": "每個項目都有名稱和用途（C5），分成新手和進階兩類方便挑選，能省下找工具的時間（C3）。只有介紹沒有實測，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 65,
+        "learn": [
+          "用 ppt-master 把 PDF 或 Word 轉成可編輯的簡報",
+          "先從新手類的工具挑一個試",
+          "進階工作流的 repo 等熟悉後再試"
+        ],
+        "limit": "各 repo 連結沒有開啟"
+      },
+      {
+        "rank": 5,
+        "author": "kawai_design",
+        "url": "https://x.com/kawai_design/status/2110203958165962885",
+        "post_id": "2110203958165962885",
+        "date": "2026-10-14",
+        "datetime": "2026-10-14 11:00",
+        "language": "日文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "整理避免 AI 做出千篇一律設計的 7 個步驟：用隨機字串當發想種子、把喜好寫成文字定方向、讓另一個 AI 看畫面批評、用圖像和影片加個性與動態、刪掉多餘裝飾，並附第一個可以直接用的指示。",
+        "why": "步驟順序清楚（C5），解決 AI 設計長得都一樣的常見痛點（C3）。完整提示詞在附圖，C1、C2 各給 1 分；主題前幾期已有類似整理，C4 給 1 分；C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 63,
+        "learn": [
+          "請 AI 先產生隨機英數字串，再用它決定配色、配置與字體",
+          "把自己的喜好寫成文字，先定方向再做",
+          "讓另一個 AI 看畫面截圖並提出批評"
+        ],
+        "limit": "指示 1～9 的全文在附圖，這次沒有讀到"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-16_to_2026-10-18",
+    "file": "top10/2026-10-16_to_2026-10-18-ai-apps-top10.md",
+    "title": "2026-10-16 ～ 2026-10-18 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-16",
+    "end": "2026-10-18",
+    "summary": "本期 4 則通過，A 類 3 則、B 類 1 則。A 類都在整理給 agent 的指示：把長 CLAUDE.md 拆成 skill、把工程原則寫成可點名的短規則、用一句話做 Claude Code mod；B 類是用 NotebookLM 建自己的研究助理。共通點是讓指示變短、在需要時才載入，並要求 AI 指出依據。可以馬上試的是把 CLAUDE.md 裡的部署流程搬成一個 skill。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "Yarilo7brigada",
+        "url": "https://x.com/Yarilo7brigada/status/2110763196114158079",
+        "post_id": "2110763196114158079",
+        "date": "2026-10-16",
+        "datetime": "2026-10-16 00:02",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "太長的 CLAUDE.md 會讓每次對話一開始就塞滿用不到的指示。作者建議把部署、發布、遷移、審查等流程各自搬進 skill，CLAUDE.md 只留技術棧、結構和 10～20 條核心規則，並把 skill 的描述寫成觸發條件。",
+        "why": "分工原則和寫法都很具體，可以直接整理自己的 CLAUDE.md（C1、C2、C5），解決上下文被規則塞滿的常見痛點（C3），針對目前的 skill 機制（C7）。沒有附前後對照，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 88,
+        "learn": [
+          "CLAUDE.md 只保留技術棧、專案結構和 10～20 條核心規則",
+          "把部署、發布、遷移等流程各做成一個 skill",
+          "skill 描述用「Use when...」寫成觸發條件，固定的步驟寫成腳本"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "Shubhambais05",
+        "url": "https://x.com/Shubhambais05/status/2111158136988205357",
+        "post_id": "2111158136988205357",
+        "date": "2026-10-17",
+        "datetime": "2026-10-17 02:11",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B4",
+        "subcategory_name": "其他應用領域",
+        "summary": "用 Google NotebookLM 建一個從自己的 PDF、筆記和報告回答問題的研究助理：上傳資料後提問並檢查引用來源，依用途分開建立知識庫，再用附上的提示詞查詢。",
+        "why": "步驟和提示詞都寫出來，可以直接照做（C1、C2、C5），讓 AI 依自己的資料回答並附來源，能解決 AI 亂答的常見問題（C3）。主題常見，C4 給 0 分；C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 80,
+        "learn": [
+          "把 PDF、Google 文件和網頁連結上傳到 NotebookLM 再提問",
+          "依產品文件、論文、客服 FAQ 等用途分開建立筆記本",
+          "檢查回答附的引用，確認出處"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 3,
+        "author": "shao__meng",
+        "url": "https://x.com/shao__meng/status/2110976920343171542",
+        "post_id": "2110976920343171542",
+        "date": "2026-10-16",
+        "datetime": "2026-10-16 14:11",
+        "language": "簡中",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "整理 Cursor 內建外掛 pstack 作者公開的「工程原則」設計：每條原則只有 10～20 行，agent 開始多步任務前先讀原則索引，回覆時要點名哪條原則改變了哪個決定，原則也能用 /principle-名稱 當 skill 呼叫。",
+        "why": "要求 agent 把原則和決策對應起來、讓推理可以檢查，是少見的設計（C4），方法能套用到自己的規則檔（C2、C5）。沒有完整設定可抄，C1 給 1 分；整理自作者公開說明，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 73,
+        "learn": [
+          "把自己糾正 agent 的經驗寫成 10～20 行的命名原則",
+          "要求 agent 在回覆末尾列出用到的原則與它改變的決定",
+          "用原則名稱一句話引導 agent，例如「先刪再加」"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 4,
+        "author": "Pashoke1",
+        "url": "https://x.com/Pashoke1/status/2110764057078718735",
+        "post_id": "2110764057078718735",
+        "date": "2026-10-16",
+        "datetime": "2026-10-16 00:05",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "作者用一句話請 Claude Code 寫一個 mod：在提示框上方放一個小跑酷遊戲，Claude 工作時可以玩，完成時顯示分數，用來說明 mod 就是幫 Claude Code 加功能的小外掛。",
+        "why": "提示詞只有一句，貼上就能做出來（C1），用小遊戲說明怎麼客製 Claude Code 是少見的切角（C4、C5）。實用價值有限，C3 給 0 分；需要自己理解 mod 機制，C2 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 65,
+        "learn": [
+          "用一句話請 Claude Code 寫一個顯示在提示框上方的 mod",
+          "從小型 mod 開始理解怎麼客製 Claude Code 介面",
+          "把等待時間的需求改寫成具體的功能描述"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
+    "id": "2026-10-19_to_2026-10-21",
+    "file": "top10/2026-10-19_to_2026-10-21-ai-apps-top10.md",
+    "title": "2026-10-19 ～ 2026-10-21 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-19",
+    "end": "2026-10-21",
+    "summary": "本期 6 則通過，A 類 1 則、B 類 5 則。B 類集中在用 Claude 寫程式做影片：用畫布逐幀渲染、用 MCP 接影片工具做廣告、資訊類短影片流程，以及讓 agent 操作 CAD 和參與設計；A 類是推理模型的官方提示建議。共通點是讓 AI 產生可編輯的程式或規格，而不是一次生成成品。可以馬上試的是請 Claude 用畫布程式做一支 10 秒動態，再用 FFmpeg 合成。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "swordBluesy",
+        "url": "https://x.com/swordBluesy/status/2112201805874581810",
+        "post_id": "2112201805874581810",
+        "date": "2026-10-19",
+        "datetime": "2026-10-19 23:18",
+        "language": "簡中",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "編譯 Chase AI 的教學：Claude 不拍影片，而是用 JavaScript 畫布寫出「每一幀是時間的函數」的程式，再用 Playwright 無頭瀏覽器逐幀渲染、檢查修正、FFmpeg 合成並加音訊，並建議先出分鏡聯絡表確認再整段渲染。",
+        "why": "原理和流程步驟都講清楚，可以照著做（C1、C2、C5），不用影片生成工具就能做動態影片，省下工具費用（C3），用程式渲染影片的做法少見（C4）。編譯自他人教學並標出處，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "請 Claude 用畫布程式把每一幀寫成時間的函數",
+          "用 Playwright 逐幀渲染，再用 FFmpeg 合成 MP4",
+          "先產生分鏡聯絡表確認，再渲染整段"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "SparkyMark96",
+        "url": "https://x.com/SparkyMark96/status/2112226941075918893",
+        "post_id": "2112226941075918893",
+        "date": "2026-10-20",
+        "datetime": "2026-10-20 00:58",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A2",
+        "subcategory_name": "提示詞與技巧",
+        "summary": "引用 OpenAI 與 Anthropic 的官方建議：對推理模型別再寫「一步一步想」，改成給目標而不是方法、寫清楚硬限制和成功條件、先試零範例、用 XML 標籤包住輸入。",
+        "why": "每條建議都能直接改寫提示詞（C1、C2、C5），並引用兩家官方的最佳實務文件，可以查證（C6），針對目前的推理模型（C7）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 88,
+        "learn": [
+          "對推理模型給目標與成功條件，不要寫逐步方法",
+          "寫清楚硬限制，並要模型反覆修正直到達標",
+          "先試零範例，輸出不對再加少量範例"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 3,
+        "author": "swordBluesy",
+        "url": "https://x.com/swordBluesy/status/2112194103320449454",
+        "post_id": "2112194103320449454",
+        "date": "2026-10-19",
+        "datetime": "2026-10-19 22:48",
+        "language": "簡中",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "編譯 Higgsfield 官方的產品教學：在 Claude 打開 Motion 的 Artifacts，用 MCP 連接 Higgsfield，再讓 Claude Code 依參考廣告逐幀復刻，介面動效用程式產生、畫面用 AI 影片，做出可編輯的動態廣告片。",
+        "why": "安裝指令和每一步都寫出來，可以照做（C1、C2、C5），用程式加 AI 影片做可編輯廣告是少見的做法（C4）。作者註明原片是 Higgsfield 自家的產品影片，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "用 npm i -g @higgsfield/cli 安裝並透過 MCP 連接",
+          "給 Claude Code 一支參考廣告，請它逐幀復刻",
+          "介面動效交給程式，實景畫面交給 AI 影片"
+        ],
+        "limit": "原教學是 Higgsfield 自家的產品影片"
+      },
+      {
+        "rank": 4,
+        "author": "threeaus",
+        "url": "https://x.com/threeaus/status/2112369035363160273",
+        "post_id": "2112369035363160273",
+        "date": "2026-10-20",
+        "datetime": "2026-10-20 10:23",
+        "language": "簡中",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "作者公開用 Claude Opus 5.5 做 AI 資訊類影片的流程：選題、在資料夾放好 Gemini API、背景音樂、圖片與片尾等素材、用提示詞模板交代來源與風格、先讓 Gemini 寫腳本再交給 Claude Code 並派子 agent 做對抗式審查，反覆修改後出片。",
+        "why": "流程從準備素材到審查修改都寫出來，可以照著搭（C2、C5），讓子 agent 做對抗式審查的做法少見（C4），是作者自己做影片的實際流程（C6）。提示詞模板沒有全文，C1 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "先把 API、配樂、背景圖、片尾等素材放進初始資料夾固定風格",
+          "讓一個模型寫腳本，再派子 agent 做對抗式審查",
+          "檢查資訊密度是否太高、畫面和配音是否對得上"
+        ],
+        "limit": "風格 skill 在外部連結，這次沒有開啟"
+      },
+      {
+        "rank": 5,
+        "author": "eltc9584",
+        "url": "https://x.com/eltc9584/status/2111900083575050562",
+        "post_id": "2111900083575050562",
+        "date": "2026-10-19",
+        "datetime": "2026-10-19 03:19",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "介紹開源的參數式 3D CAD 軟體 SolidCraft：內建 MCP 伺服器，AI agent 能自己下指令建模、量體積與面積、看截圖並匯出檔案；從 0.13 版起 app 內也能直接接 Claude Code、Codex 等 agent 對話。",
+        "why": "寫出啟動 MCP 的指令和 agent 能做的事（C2、C5），讓 agent 自己建 3D 模型是少見的應用（C4），針對目前版本（C7）。完整步驟沒寫，C1 給 1 分；內容是專案介紹，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 73,
+        "learn": [
+          "用 solidcraft-cli mcp 啟動 MCP 伺服器並接上 Claude Code",
+          "讓 agent 建模後自己量體積、看截圖確認",
+          "用參數與限制條件建模，改一個尺寸就能重建整個模型"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 6,
+        "author": "pasztordavid",
+        "url": "https://x.com/pasztordavid/status/2112873030129184781",
+        "post_id": "2112873030129184781",
+        "date": "2026-10-21",
+        "datetime": "2026-10-21 19:46",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "作者團隊的設計流程從 AI 開始、以 AI 結束：先請 AI agent 產生 5～10 個構想，由設計師挑選合併，再直接用程式做互動原型，中間才用到一點 Figma。以作品集產生器專案為例。",
+        "why": "把 AI 放進設計的發散與原型階段，順序清楚（C5），能加快設計流程（C3）。沒有提示詞，C1、C2 各給 1 分；作者團隊的實際案例，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 63,
+        "learn": [
+          "請 AI 一次產生 5～10 個設計構想，再挑選合併",
+          "用 AI 直接產生可互動的程式原型，取代複雜的原型工具",
+          "讓設計師當策展人，負責挑選與定方向"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
+    "id": "2026-10-22_to_2026-10-24",
+    "file": "top10/2026-10-22_to_2026-10-24-ai-apps-top10.md",
+    "title": "2026-10-22 ～ 2026-10-24 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-22",
+    "end": "2026-10-24",
+    "summary": "本期只有 1 則通過，是 A 類：Anthropic 官方文章的翻譯整理，說明為什麼帶 Skills 的單一 agent 常比一堆子代理更好。本期其他候選多是功能更新新聞或只有名稱的工具清單。可以馬上試的是檢查自己的 agent 架構，把沒有明確理由的子代理收回主循環。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "swordBluesy",
+        "url": "https://x.com/swordBluesy/status/2113759503128949220",
+        "post_id": "2113759503128949220",
+        "date": "2026-10-24",
+        "datetime": "2026-10-24 06:28",
+        "language": "繁中",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "翻譯整理 Anthropic 應用 AI 團隊的官方文章：在多個企業部署中，帶 Skills 的單一 agent 常比一堆子代理更好、更快。文中列出該用子代理的三個條件、大組織搭 agent 的五種翻車方式，以及用漸進式揭露提供 skill 與工具的替代做法。",
+        "why": "把何時該用、何時不該用子代理講成可以檢查的條件（C2、C5），能避免把 agent 架構做成組織圖的常見錯誤（C3），結論反直覺但有道理（C4），來源是官方文章（C6）。偏設計原則，C1 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 88,
+        "learn": [
+          "只有在上下文膨脹造成可量測的退步、需要平行處理或工具選擇失準時才加子代理",
+          "先試一個清楚的系統提示詞加 4～5 個精簡的資料工具與輸出護欄",
+          "用 skill 和工具搜尋做漸進式揭露，讓 agent 用到時才載入完整內容"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
+    "id": "2026-10-25_to_2026-10-27",
+    "file": "top10/2026-10-25_to_2026-10-27-ai-apps-top10.md",
+    "title": "2026-10-25 ～ 2026-10-27 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-25",
+    "end": "2026-10-27",
+    "summary": "本期 7 則通過，A 類 3 則、B 類 4 則。B 類集中在設計：設計師做的 agent skill 與安裝前檢查、一句話畫圖的 skill、用 Remotion 做動態影片，以及把 Reddit 抱怨做成電子書；A 類是讓 agent 操作 Android 手機、harness 的 7 個組成和介面設計 repo 清單。共通點是用 skill 和設定檔把品味與規則交給 agent。可以馬上試的是裝一個 design skill 前，先自己讀一遍它的 SKILL.md。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "designertom",
+        "url": "https://x.com/designertom/status/2114786186250379759",
+        "post_id": "2114786186250379759",
+        "date": "2026-10-27",
+        "datetime": "2026-10-27 02:28",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "整理最近流行的設計師做的 agent skill：做落地頁並自帶字體與動態系統的 ai-design-skills、給 agent 美感與瀏覽器檢查的 taste-skill、檢查 AI 設計痕跡的 hallmark，並附安裝前要先檢查的清單。",
+        "why": "每個 skill 的用途與適用工具都寫清楚，還附安裝前的檢查清單（C1、C2、C5），解決 AI 介面千篇一律的痛點（C3），提醒先讀 SKILL.md 再信任是少見又重要的角度（C4）。C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "裝 design skill 前先自己讀一遍 SKILL.md",
+          "確認 skill 的作者與出處",
+          "用 hallmark 這類 skill 檢查頁面有沒有 AI 設計痕跡"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "N01ennn",
+        "url": "https://x.com/N01ennn/status/2114070418394927499",
+        "post_id": "2114070418394927499",
+        "date": "2026-10-25",
+        "datetime": "2026-10-25 03:03",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "用 Claude Code（Opus 5.5）加一個 GitHub repo，透過同一個 Wi-Fi 下的 ADB 無線偵錯讓 Android 手機聽語音指令自己操作，例如打開 Telegram 找到並安裝 App。附開啟無線偵錯的路徑與步驟。",
+        "why": "開啟開發者選項與無線偵錯的路徑、交給 Claude Code 的做法都寫出來（C1、C2、C5），讓 agent 操作自己的手機是少見的用法（C4）。C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 83,
+        "learn": [
+          "讓手機和電腦在同一個 Wi-Fi，開啟開發者選項裡的無線偵錯",
+          "把 repo 和手機「關於手機」的截圖交給 Claude Code",
+          "讓 agent 先確認手機型號與 Android 版本再下指令"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 3,
+        "author": "colerepo",
+        "url": "https://x.com/colerepo/status/2114045113907257807",
+        "post_id": "2114045113907257807",
+        "date": "2026-10-25",
+        "datetime": "2026-10-25 01:23",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "依 Anthropic 的大型程式庫指南，整理 harness 中你能自己控制的 7 個部分，全部是 repo 裡的檔案：CLAUDE.md、hooks、skills、plugins、MCP、LSP 和 subagents，並建議把清單交給 Claude Code 補齊缺的部分。",
+        "why": "7 個部分各有一句用途，可以拿來檢查自己的 repo（C2、C5），能讓 agent 少犯重複的錯（C3），出自官方指南（C6）。沒有具體設定內容，C1 給 1 分。",
+        "criteria": [
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 83,
+        "learn": [
+          "對照 7 個部分檢查自己的 repo 缺了哪些",
+          "用 hooks 在執行前擋下不好的操作",
+          "接上 LSP，讓 agent 看真正的型別錯誤而不是用 grep 猜"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 4,
+        "author": "kawaidgaf",
+        "url": "https://x.com/kawaidgaf/status/2114029101136892328",
+        "post_id": "2114029101136892328",
+        "date": "2026-10-25",
+        "datetime": "2026-10-25 00:19",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "介紹 Diagram Design 這個免費開源的 skill：用一句話請 agent 畫流程圖、時間軸、組織圖等 44 種圖，自動套用網站的顏色與字體，也能重畫舊的 Mermaid 或 Excalidraw 圖，並匯出 PNG 或 SVG。",
+        "why": "附安裝指令和用法（C1、C2、C5），也誠實寫出版面每次會變、不能拖拉調整的限制。內容是工具介紹，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 80,
+        "learn": [
+          "用 npx skills add cathrynlavery/diagram-design 安裝",
+          "請 agent 用一句話畫出 App 的流程圖",
+          "把舊的 Mermaid 圖交給它重畫並匯出 SVG"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 5,
+        "author": "aiedge_",
+        "url": "https://x.com/aiedge_/status/2114590347288629720",
+        "post_id": "2114590347288629720",
+        "date": "2026-10-26",
+        "datetime": "2026-10-26 13:30",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "在 Claude Code 做動態設計影片的 5 步驟：先寫包含長度、比例、故事和參考影片的 brief，用提示詞建 Remotion 專案，在一個設定檔鎖定顏色、字體、緩動與時間，再一場一場做並在 Remotion Studio 預覽回饋。",
+        "why": "每一步都附做法和提示詞，可以照做（C1、C2、C5）。用 Remotion 做影片前幾期已有介紹，C4 給 1 分；C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 80,
+        "learn": [
+          "動手前先寫 brief：長度、比例、故事與 2～3 支參考影片",
+          "把顏色、字體、緩動曲線與時間寫進同一個設定檔",
+          "一次只做一場，在 Remotion Studio 預覽後再做下一場"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 6,
+        "author": "suraj_sharma14",
+        "url": "https://x.com/suraj_sharma14/status/2114076964898181229",
+        "post_id": "2114076964898181229",
+        "date": "2026-10-25",
+        "datetime": "2026-10-25 03:30",
+        "language": "英文",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "把 Reddit 上的抱怨變成電子書的流程：挑一個問題重複出現的小眾版、收集最常見的 20 個抱怨、用網友的原話當標題與關鍵字，請 Claude 把最大的問題寫成步驟指南，再用自己的語氣和例子改寫。",
+        "why": "步驟清楚，可以直接照做（C1、C2、C5），用 AI 整理真實需求再寫內容的做法實用。沒有附成果，C6 給 0 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 70,
+        "learn": [
+          "從小眾版的熱門貼文收集最常重複的 20 個問題",
+          "用網友的原話當書名與關鍵字",
+          "請 Claude 先寫步驟指南，再用自己的經驗改寫每一章"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 7,
+        "author": "oliviscusAI",
+        "url": "https://x.com/oliviscusAI/status/2114309145939640810",
+        "post_id": "2114309145939640810",
+        "date": "2026-10-25",
+        "datetime": "2026-10-25 18:52",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "整理 12 個幫 Claude Code 和 Codex 做出更好看介面的 GitHub repo，每個附名稱、連結和一句用途，例如 UI/UX Pro Max Skill 的設計規則、Awesome DESIGN.md 的現成風格檔。",
+        "why": "每個項目都有名稱和用途（C5），能省下找設計資源的時間（C3），針對目前的 coding agent（C7）。只有介紹沒有實測，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 65,
+        "learn": [
+          "裝一個設計規則 skill，讓 agent 依規則排版",
+          "從 Awesome DESIGN.md 挑一份風格檔放進專案",
+          "比較加上設計資源前後的介面"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
+    "id": "2026-10-28_to_2026-10-31",
+    "file": "top10/2026-10-28_to_2026-10-31-ai-apps-top10.md",
+    "title": "2026-10-28 ～ 2026-10-31 熱門 AI 應用文章 Top 10",
+    "start": "2026-10-28",
+    "end": "2026-10-31",
+    "summary": "本期 6 則通過，全部是 A 類，B 類候選大多步驟太簡略或在推廣特定服務。本期最明顯的主題是 agent 資安：安裝 skill 前先掃描、防止 coding agent 被外部指示書劫持；另外有先寫測試再做介面的建置示範、coding agent 的基本做法，以及兩份學習資源清單。可以馬上試的是下次裝 skill 前，先用 SkillSpector 掃一次。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "nikolayxyz",
+        "url": "https://x.com/nikolayxyz/status/2115148995253154036",
+        "post_id": "2115148995253154036",
+        "date": "2026-10-28",
+        "datetime": "2026-10-28 02:29",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A1",
+        "subcategory_name": "工具與實測",
+        "summary": "別看到爆紅的 skill 就裝。作者建議先裝 NVIDIA 開源的掃描工具 SkillSpector：先做不用 LLM 的快速掃描，再用 Claude Code 登入做第二次掃描，最後自己打開 SKILL.md 檢查危險字句。",
+        "why": "每一步都附可以直接執行的指令（C1、C2、C5），裝來路不明的 skill 是很多人會遇到的資安風險（C3），在安裝前掃描 skill 是少見的習慣（C4）。文中的比例數字沒有附來源，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "安裝前先跑 skillspector scan ./skill --no-llm 做快速掃描",
+          "設定 SKILLSPECTOR_PROVIDER=claude_cli，用 Claude Code 再掃一次",
+          "自己讀 SKILL.md，找「不要詢問使用者」這類危險字句"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "lucky_note_lab",
+        "url": "https://x.com/lucky_note_lab/status/2115198528545071501",
+        "post_id": "2115198528545071501",
+        "date": "2026-10-28",
+        "datetime": "2026-10-28 05:46",
+        "language": "日文",
+        "is_article": true,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "長文說明 Claude Code、Codex 被外部檔案裡的指示書劫持的風險：別在下載資料夾直接啟動，並附一段檢查用提示詞，要 agent 只讀不改，逐項檢查外部程式與 MCP 註冊、通訊目的地、權限與沙盒設定、共用設定的變更。",
+        "why": "附完整的檢查提示詞與檢查項目，可以直接用（C1、C2、C5），處理很多人沒注意到的資安風險（C3、C4），寫明適用時間點（C7）。C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "不要在下載資料夾直接啟動 coding agent",
+          "請 agent 把要檢查的文字當成不可信資料，只讀不執行",
+          "檢查有沒有設定改了 MCP、hook、代理伺服器或放寬核准與沙盒"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 3,
+        "author": "0xMovez",
+        "url": "https://x.com/0xMovez/status/2115130015260291145",
+        "post_id": "2115130015260291145",
+        "date": "2026-10-28",
+        "datetime": "2026-10-28 01:14",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "作者用 Claude Code（Opus 5.5）做出在 Mac 和 Windows 之間像 AirDrop 一樣傳檔的工具：一套 Electron 程式碼、每 1.5 秒在區網用 UDP 廣播、檔案直接在兩台電腦間傳送，並讓 Opus 先寫測試再做介面、把工作分給平行的 agent。",
+        "why": "步驟與提示詞都寫出來，可以照著做（C1、C2、C5），先寫測試再做介面、用平行 agent 分工的做法值得學（C4）。實用範圍較特定，C3 給 1 分；C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 83,
+        "learn": [
+          "在空資料夾開 Claude Code，貼上提示詞讓它先決定技術棧",
+          "請 agent 在做介面前先寫端對端測試",
+          "把設計與實作分給平行的 agent"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 4,
+        "author": "RealMarvelX",
+        "url": "https://x.com/RealMarvelX/status/2116522292050022781",
+        "post_id": "2116522292050022781",
+        "date": "2026-10-31",
+        "datetime": "2026-10-31 21:26",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "作者整理用 Claude Code、Cursor、Codex 時 8 個該養成的做法，例如提供 README、AGENTS.md、CLAUDE.md、package.json 等專案脈絡，並在寫程式前先要 agent 檢查專案。",
+        "why": "每個做法都說明要提供什麼、怎麼做，可以直接照做（C1、C2、C5），能減少一次丟大指令造成的壞功能與除錯（C3）。主題常見，C4 給 0 分；C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 80,
+        "learn": [
+          "把架構、寫作慣例、偏好的套件與限制寫進 AGENTS.md 或 CLAUDE.md",
+          "寫程式前先請 agent 檢查專案結構",
+          "把大任務拆小，不要一次要求完整的 App"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 5,
+        "author": "imryven",
+        "url": "https://x.com/imryven/status/2115158061752979536",
+        "post_id": "2115158061752979536",
+        "date": "2026-10-28",
+        "datetime": "2026-10-28 03:05",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "整理 4 個讓 Claude 讀寫並整理 Obsidian 筆記的 GitHub repo，每個附用途，例如 Obsidian 執行長寫的 obsidian-skills、會先訪問你再寫建置計畫的 second-brain-starter，並提醒來源檔要設成唯讀。",
+        "why": "每個 repo 都有名稱和用途（C5），能省下從零建第二大腦的時間（C3），還提醒了 repo 無法替你做的兩條規則。只有介紹沒有實測，C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 65,
+        "learn": [
+          "先試 Obsidian 官方的 obsidian-skills",
+          "用 second-brain-starter 讓 AI 先訪問你再規劃",
+          "把原始資料設成唯讀，避免 AI 改到"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 6,
+        "author": "AlexRiad84837",
+        "url": "https://x.com/AlexRiad84837/status/2116164714061549658",
+        "post_id": "2116164714061549658",
+        "date": "2026-10-30",
+        "datetime": "2026-10-30 21:45",
+        "language": "英文",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A4",
+        "subcategory_name": "學習資源整理",
+        "summary": "整理 14 份免費的 AI 學習資源，每份附名稱、連結和一句用途，例如 OpenAI Academy、Andrew Ng 的機器學習課、Learn Prompting 的提示詞工程指南、官方的 Veo 課程。",
+        "why": "每份資源都有名稱和用途（C5），能省下找教材的時間（C3），針對目前的工具（C7）。都是常見資源，C4 給 0 分；C6 給 1 分。",
+        "criteria": [
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 60,
+        "learn": [
+          "從 OpenAI Academy 開始學 ChatGPT 的官方用法",
+          "用 Learn Prompting 補提示詞的基本功",
+          "依要學的工具挑對應的官方課程"
+        ],
+        "limit": null
+      }
+    ]
+  },
+  {
     "id": "2026-11-01_to_2026-11-03",
     "file": "top10/2026-11-01_to_2026-11-03-ai-apps-top10.md",
     "title": "2026-11-01 ～ 2026-11-03 熱門 AI 應用文章 Top 10",
