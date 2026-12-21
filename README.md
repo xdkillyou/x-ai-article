@@ -43,3 +43,14 @@ python3 scripts/build_data.py
 每 3 天一期（每月 1、4、7、10、13、16、19、22、25、28 號），每期涵蓋上次到昨天。2026-11 是整月一份。
 
 2026-12-14 起改用規格書 v1。11 月與 12-10～12-12 兩期是舊期別，名次沿用當時順序，沒有替換入選；依 v1 重新檢視後內容不完整的貼文，在「內容限制」註明。
+
+## AI 研究員分頁
+
+2026-12-21 新增。網站上方可以在「Top 10」和「AI 研究員」之間切換，AI 研究員分頁在 [researchers.html](https://xdkillyou.github.io/x-ai-article/researchers.html)。
+
+這個分頁記錄主名單 35 位 AI 研究員在 X 上發表的 AI 相關建議或研究文章，每篇顯示作者、單位、語言、發文時間、類型（建議／研究）、簡單總結、為什麼記錄、可以學到什麼。不評分、不排名，也不顯示任何互動數字。可以選期別、全文搜尋，並依單位、類型、作者和語言篩選。
+
+- 收錄規則：[docs/researcher-spec.md](docs/researcher-spec.md)
+- 追蹤名單：[researchers/accounts.json](researchers/accounts.json)
+- 每期 Markdown：`researchers/YYYY-MM-DD_to_YYYY-MM-DD-ai-researchers.md`
+- 網站資料：`data/researchers.json`，由 `python3 scripts/build_researchers.py` 產生

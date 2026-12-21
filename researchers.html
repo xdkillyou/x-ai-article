@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 研究員貼文｜X 熱門 AI 應用文章 Top 10</title>
+  <meta name="description" content="記錄 AI 研究員在 X 上發表的 AI 相關建議與研究文章，每篇有簡單總結、為什麼記錄、可以學到什麼。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f4a3c'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' fill='%23f6f4ef' text-anchor='middle'%3E10%3C/text%3E%3C/svg%3E">
+  <script src="assets/researchers.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results">跳到結果</a>
+  <nav class="tabs wrap" aria-label="分頁">
+    <a href="./">Top 10</a>
+    <a href="researchers.html" aria-current="page">AI 研究員</a>
+  </nav>
+  <header class="site-head">
+    <div class="wrap">
+      <p class="eyebrow">AI 研究員在 X 上的建議與研究</p>
+      <h1>AI 研究員貼文</h1>
+      <p class="lede">記錄 Anthropic、OpenAI、Google DeepMind、xAI、Meta AI、Mistral 等機構的研究人員，以及知名研究者，在 X 上發表的 <strong>AI 相關建議</strong>（怎麼用 AI、工具、工作流、研究或學習方法）和 <strong>研究成果</strong>（論文、技術報告、研究發現、研究解說）。每篇都寫清楚簡單總結、為什麼記錄、可以學到什麼。這裡不排名。</p>
+      <p class="spec-link"><a href="https://github.com/xdkillyou/x-ai-article/blob/main/docs/researcher-spec.md" target="_blank" rel="noopener noreferrer">查看收錄規則<span class="sr-only">（另開新分頁）</span></a>：追蹤名單和收錄標準列在裡面。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form class="controls" id="controls" role="search" aria-label="篩選">
+      <div class="field field-search">
+        <label for="q">搜尋</label>
+        <input type="search" id="q" name="q" placeholder="搜尋作者、單位、總結、記錄原因或學到的東西" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div class="field">
+        <label for="period">期別</label>
+        <select id="period" name="period"><option value="all">全部期別</option></select>
+      </div>
+      <div class="field">
+        <label for="org">單位</label>
+        <select id="org" name="org"><option value="">全部單位</option></select>
+      </div>
+      <div class="field">
+        <label for="type">類型</label>
+        <select id="type" name="type">
+          <option value="">全部類型</option>
+          <option value="建議">建議</option>
+          <option value="研究">研究</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="author">作者</label>
+        <select id="author" name="author"><option value="">全部作者</option></select>
+      </div>
+      <div class="field">
+        <label for="lang">語言</label>
+        <select id="lang" name="lang"><option value="">全部語言</option></select>
+      </div>
+      <div class="controls-foot">
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="controls-actions">
+          <button type="button" class="btn" id="reset">清除篩選</button>
+          <button type="button" class="btn" id="copy">複製篩選連結</button>
+        </div>
+      </div>
+    </form>
+
+    <details class="accounts" id="accounts">
+      <summary>追蹤名單（<span id="accounts-count"></span> 個帳號）</summary>
+      <div id="accounts-list" class="accounts-list"></div>
+    </details>
+
+    <section id="summaries" class="summaries" aria-label="本期說明"></section>
+
+    <section id="results" class="results" aria-label="貼文列表" tabindex="-1">
+      <ol class="cards" id="cards"></ol>
+      <p class="empty" id="empty" hidden>沒有符合條件的貼文，試試清除篩選。</p>
+      <p class="empty" id="load-error" hidden>資料載入失敗，請稍後再試。</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p><a href="https://github.com/xdkillyou/x-ai-article/blob/main/docs/researcher-spec.md" target="_blank" rel="noopener noreferrer">收錄規則</a>　·　原始報告與資料：<a href="https://github.com/xdkillyou/x-ai-article" target="_blank" rel="noopener noreferrer">github.com/xdkillyou/x-ai-article</a></p>
+    </div>
+  </footer>
+
+  <template id="card-tpl">
+    <li class="card">
+      <div class="card-top card-top-plain">
+        <div class="card-id">
+          <a class="author" target="_blank" rel="noopener noreferrer"></a>
+          <span class="author-name"></span>
+          <p class="meta"></p>
+        </div>
+        <span class="period-tag"></span>
+      </div>
+      <p class="tags"><span class="cat-tag type-tag"></span> <span class="org-tag"></span></p>
+      <section class="block block-summary">
+        <h3>簡單總結</h3>
+        <p class="summary-text"></p>
+      </section>
+      <section class="block block-why">
+        <h3>為什麼記錄</h3>
+        <p class="why-text"></p>
+      </section>
+      <section class="block block-learn">
+        <h3>可以學到什麼</h3>
+        <ul class="learn-list"></ul>
+      </section>
+      <p class="limit" hidden></p>
+      <a class="open" target="_blank" rel="noopener noreferrer">在 X 開啟貼文<span class="sr-only">（另開新分頁）</span></a>
+    </li>
+  </template>
+</body>
+</html>

@@ -174,3 +174,26 @@ select { appearance: none; padding-right: var(--s6);
   .summary { padding: var(--s4); }
   .controls-foot { align-items: stretch; }
 }
+
+/* 分頁切換：Top 10 ／ AI 研究員 */
+.tabs { display: flex; gap: var(--s2); padding-top: var(--s4); }
+.tabs a {
+  display: inline-flex; align-items: center; min-height: 40px; padding: var(--s1) var(--s4);
+  border: 1px solid var(--line-strong); border-radius: 999px;
+  color: var(--text); text-decoration: none; font-size: 0.9375rem; font-weight: 600; background: var(--surface);
+}
+.tabs a:hover { background: var(--surface-2); }
+.tabs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+body:has(.tabs) .site-head { padding-top: var(--s5); }
+
+/* AI 研究員分頁 */
+.card-top-plain { grid-template-columns: 1fr auto; }
+.author-name { margin-left: var(--s2); color: var(--muted); font-size: 0.9375rem; }
+.org-tag { display: inline-block; font-size: 0.8125rem; padding: 2px var(--s3); border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.type-tag.type-research { background: var(--surface-2); color: var(--text); }
+.accounts { margin-top: var(--s4); padding: var(--s3) var(--s4); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); }
+.accounts > summary { cursor: pointer; font-weight: 600; font-size: 0.9375rem; }
+.accounts-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--s3) var(--s4); margin-top: var(--s3); }
+.accounts-org h2 { margin: 0 0 var(--s1); font-size: 0.875rem; color: var(--accent); }
+.accounts-org ul { list-style: none; margin: 0; padding: 0; font-size: 0.875rem; }
+.accounts-org li { color: var(--muted); overflow-wrap: anywhere; }

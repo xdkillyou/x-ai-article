@@ -1,0 +1,180 @@
+{
+  "note": "AI 研究員分頁的追蹤名單（主名單 35 個）。單位依 2026-12-21 整理的名單。",
+  "accounts": [
+    {
+      "handle": "alexalbert__",
+      "name": "Alex Albert",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "bcherny",
+      "name": "Boris Cherny",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "ch402",
+      "name": "Chris Olah",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "AmandaAskell",
+      "name": "Amanda Askell",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "janleike",
+      "name": "Jan Leike",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "_sholtodouglas",
+      "name": "Sholto Douglas",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "mlpowered",
+      "name": "Emmanuel Ameisen",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "polynoamial",
+      "name": "Noam Brown",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "markchen90",
+      "name": "Mark Chen",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "SebastienBubeck",
+      "name": "Sebastien Bubeck",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "aidan_mclau",
+      "name": "Aidan McLaughlin",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "HamelHusain",
+      "name": "Hamel Husain",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "tszzl",
+      "name": "roon",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "OfficialLoganK",
+      "name": "Logan Kilpatrick",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "_philschmid",
+      "name": "Philipp Schmid",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "YiTayML",
+      "name": "Yi Tay",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "pushmeet",
+      "name": "Pushmeet Kohli",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "davisblalock",
+      "name": "Davis Blalock",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "mycharmspace",
+      "name": "Tianyi Zhang",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "billyuchenlin",
+      "name": "Bill Yuchen Lin",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "jw2yang4ai",
+      "name": "Jianwei (Jerry) Yang",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "aman_madaan",
+      "name": "Aman Madaan",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "zeliu_",
+      "name": "Ze Liu",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "AlvinLiu27",
+      "name": "Xian Liu",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "sivil_taram",
+      "name": "Qian Liu",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "giffmana",
+      "name": "Lucas Beyer",
+      "org": "Meta AI"
+    },
+    {
+      "handle": "denny_zhou",
+      "name": "Denny Zhou",
+      "org": "Meta AI"
+    },
+    {
+      "handle": "GuillaumeLample",
+      "name": "Guillaume Lample",
+      "org": "Mistral"
+    },
+    {
+      "handle": "karpathy",
+      "name": "Andrej Karpathy",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "lilianweng",
+      "name": "Lilian Weng",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "johnschulman2",
+      "name": "John Schulman",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "ylecun",
+      "name": "Yann LeCun",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "DrJimFan",
+      "name": "Jim Fan",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "rasbt",
+      "name": "Sebastian Raschka",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "AndrewYNg",
+      "name": "Andrew Ng",
+      "org": "其他研究者"
+    }
+  ]
+}

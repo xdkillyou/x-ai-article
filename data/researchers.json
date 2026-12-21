@@ -1,0 +1,1038 @@
+{
+  "accounts": [
+    {
+      "handle": "alexalbert__",
+      "name": "Alex Albert",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "bcherny",
+      "name": "Boris Cherny",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "ch402",
+      "name": "Chris Olah",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "AmandaAskell",
+      "name": "Amanda Askell",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "janleike",
+      "name": "Jan Leike",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "_sholtodouglas",
+      "name": "Sholto Douglas",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "mlpowered",
+      "name": "Emmanuel Ameisen",
+      "org": "Anthropic（Claude）"
+    },
+    {
+      "handle": "polynoamial",
+      "name": "Noam Brown",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "markchen90",
+      "name": "Mark Chen",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "SebastienBubeck",
+      "name": "Sebastien Bubeck",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "aidan_mclau",
+      "name": "Aidan McLaughlin",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "HamelHusain",
+      "name": "Hamel Husain",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "tszzl",
+      "name": "roon",
+      "org": "OpenAI"
+    },
+    {
+      "handle": "OfficialLoganK",
+      "name": "Logan Kilpatrick",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "_philschmid",
+      "name": "Philipp Schmid",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "YiTayML",
+      "name": "Yi Tay",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "pushmeet",
+      "name": "Pushmeet Kohli",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "davisblalock",
+      "name": "Davis Blalock",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "mycharmspace",
+      "name": "Tianyi Zhang",
+      "org": "Google DeepMind（Gemini）"
+    },
+    {
+      "handle": "billyuchenlin",
+      "name": "Bill Yuchen Lin",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "jw2yang4ai",
+      "name": "Jianwei (Jerry) Yang",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "aman_madaan",
+      "name": "Aman Madaan",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "zeliu_",
+      "name": "Ze Liu",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "AlvinLiu27",
+      "name": "Xian Liu",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "sivil_taram",
+      "name": "Qian Liu",
+      "org": "xAI（Grok）"
+    },
+    {
+      "handle": "giffmana",
+      "name": "Lucas Beyer",
+      "org": "Meta AI"
+    },
+    {
+      "handle": "denny_zhou",
+      "name": "Denny Zhou",
+      "org": "Meta AI"
+    },
+    {
+      "handle": "GuillaumeLample",
+      "name": "Guillaume Lample",
+      "org": "Mistral"
+    },
+    {
+      "handle": "karpathy",
+      "name": "Andrej Karpathy",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "lilianweng",
+      "name": "Lilian Weng",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "johnschulman2",
+      "name": "John Schulman",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "ylecun",
+      "name": "Yann LeCun",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "DrJimFan",
+      "name": "Jim Fan",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "rasbt",
+      "name": "Sebastian Raschka",
+      "org": "其他研究者"
+    },
+    {
+      "handle": "AndrewYNg",
+      "name": "Andrew Ng",
+      "org": "其他研究者"
+    }
+  ],
+  "periods": [
+    {
+      "id": "2026-12-01_to_2026-12-03",
+      "file": "researchers/2026-12-01_to_2026-12-03-ai-researchers.md",
+      "title": "AI 研究員貼文：2026-12-01 至 2026-12-03",
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "note": null,
+      "summary": "本期從主名單 35 位 AI 研究員的貼文中，記錄 9 篇 AI 相關建議或研究文章（建議 6 篇、研究 3 篇），作者：@_philschmid、@HamelHusain、@rasbt、@pushmeet、@aidan_mclau。依發文時間排序，不排名。",
+      "posts": [
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2127436989637251123",
+          "post_id": "2127436989637251123",
+          "datetime": "2026-12-01 00:17",
+          "type": "建議",
+          "form": "X Article 長文",
+          "summary": "用一篇長文說明 agent swarm（代理群）和傳統 sub-agent 的差別：多個代理同時朝同一個目標工作，透過共用訊息板互相交流。多數 swarm 有四個部分：協調者或任務佇列、各自獨立的工作者、共用訊息板、獨立的驗證者。文章也說明 swarm 適合深度研究、多套件重構、平行除錯等情境，以及代價是 token 用量較高。",
+          "why": "把多代理協作的架構拆成清楚的元件，並說明什麼任務值得用、什麼任務用單一代理比較省，讀完就能判斷自己的工作流要不要改用 swarm。",
+          "learn": [
+            "swarm 的四個核心部分各自負責什麼，以及為什麼工作者要有獨立的 context 和 sandbox",
+            "哪些任務適合平行代理：任務太大放不進一個 context，或逐步執行太慢",
+            "swarm 的取捨：4 個代理大約快一倍，但總 token 約多一倍，小任務用單一代理比較好"
+          ],
+          "limit": null,
+          "is_article": true,
+          "date": "2026-12-01"
+        },
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2127498995279020157",
+          "post_id": "2127498995279020157",
+          "datetime": "2026-12-01 04:24",
+          "type": "建議",
+          "form": null,
+          "summary": "Hamel Husain 介紹他和夥伴對 benchmark 稽核者 Florian Brand 的訪談。貼文列出訪談章節：公開 benchmark 有什麼用、evals 和 benchmarks 的差別、benchmark 分數為什麼會誤導、評測產業的利益關係、benchmark 過擬合與商業誘因、稽核 benchmark 時先檢查什麼、誤差範圍與誤導的模型排名等。",
+          "why": "章節本身就是一份檢查公開 benchmark 可信度的清單，適合想判斷模型分數能不能參考的人。",
+          "learn": [
+            "公開 benchmark 和產品專屬 evals 的用途不同",
+            "看 benchmark 時要注意過擬合、商業誘因和誤差範圍",
+            "稽核 benchmark 時可以先從哪些地方檢查"
+          ],
+          "limit": "訪談影片約 89 分鐘，這次沒有觀看，總結只根據貼文文字和章節標題。",
+          "is_article": false,
+          "date": "2026-12-01"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2127808898597900493",
+          "post_id": "2127808898597900493",
+          "datetime": "2026-12-02 00:55",
+          "type": "研究",
+          "form": "引用轉發",
+          "summary": "Sebastian Raschka 解說 Allen AI 發布的 Olmicro 全開放小模型（275M 到 2.7B）。架構上每 4 層 Gated DeltaNet 配 1 層完整注意力，完全不用位置編碼，因為循環層本身就按順序處理 token，所以把 context 延伸到 64k 也不需要調整 RoPE。",
+          "why": "用一個新模型說明混合架構的趨勢，也指出小模型讓研究者用一般硬體就能做預訓練和強化學習實驗。",
+          "learn": [
+            "混合架構中線性注意力層和完整注意力層的比例變化",
+            "循環層按順序處理 token，因此可以省略位置編碼",
+            "小型全開放模型加上訓練過程的 checkpoint，對研究很有用"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-02"
+        },
+        {
+          "handle": "pushmeet",
+          "name": "Pushmeet Kohli",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/pushmeet/status/2127827237600727264",
+          "post_id": "2127827237600727264",
+          "datetime": "2026-12-02 02:08",
+          "type": "研究",
+          "form": null,
+          "summary": "Pushmeet Kohli 介紹 Google DeepMind 發布的開放模型 CellGemma，用來預測人類細胞對候選藥物的反應。早期概念驗證結果找到一個可能提升 CAR T 細胞療法效果的藥物，但他也說明這只是實驗室培養細胞的臨床前結果，還需要更多驗證。",
+          "why": "記錄 AI 用在細胞生物學和藥物研究的一項成果，並清楚交代結果的限制。",
+          "learn": [
+            "CellGemma 處理的問題：模擬人類細胞對藥物的反應",
+            "AI 找到的候選藥物仍需要進一步實驗驗證"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-02"
+        },
+        {
+          "handle": "aidan_mclau",
+          "name": "Aidan McLaughlin",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/aidan_mclau/status/2128008422461423632",
+          "post_id": "2128008422461423632",
+          "datetime": "2026-12-02 14:08",
+          "type": "建議",
+          "form": null,
+          "summary": "Aidan McLaughlin 的研究建議：優先做能降低偏差的事，而不是降低雜訊的事；把算力和資料擴展到極限；只有在確定更簡單的方法不可能出現新能力時，才增加複雜度。",
+          "why": "濃縮成三句的研究取捨原則，提醒先把簡單方法的規模做滿，再考慮複雜設計。",
+          "learn": [
+            "區分降低偏差和降低雜訊，優先處理偏差",
+            "先擴展算力和資料，再考慮增加方法的複雜度"
+          ],
+          "limit": "作者在同一時間發了三則內容幾乎相同的版本，這裡記錄最後一則。",
+          "is_article": false,
+          "date": "2026-12-02"
+        },
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2128236595153379436",
+          "post_id": "2128236595153379436",
+          "datetime": "2026-12-03 05:15",
+          "type": "建議",
+          "form": "引用轉發",
+          "summary": "Hamel 轉述 Florian Brand 說的「評測產業複合體」：benchmark 建立者和相關業者販售資料或服務，並大量行銷 benchmark；把 benchmark 行銷得好，相關訓練資料也更好賣。他建議看一個 benchmark 時，花 10 分鐘了解背後的利益關係。",
+          "why": "提醒 benchmark 分數背後可能有商業誘因，提供一個簡單可做的檢查動作。",
+          "learn": [
+            "benchmark 的行銷和相關資料、服務的銷售可能互相拉抬",
+            "採用 benchmark 前先了解建立者的利益關係"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-03"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2128252093400236223",
+          "post_id": "2128252093400236223",
+          "datetime": "2026-12-03 06:16",
+          "type": "研究",
+          "form": "引用轉發",
+          "summary": "Raschka 對遞迴自我改進（RSI）討論的看法：RSI 不會自動代表進展更快、模型更好，只有在勝過現在由 AI 輔助的人類工程師時才有幫助；即使如此，仍可能受算力限制，因為能同時跑的實驗數量有限。所以沒有 RSI 但算力更多、工程師更強的實驗室，仍可能追上甚至超過有 RSI 的實驗室。",
+          "why": "從研究和工程的角度拆解 RSI 的限制，指出算力仍是瓶頸。",
+          "learn": [
+            "評估 RSI 的影響時，要和現有 AI 輔助的工程流程比較",
+            "平行實驗受算力限制，自我改進不一定能轉成更快的進展"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-03"
+        },
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2128306336966602982",
+          "post_id": "2128306336966602982",
+          "datetime": "2026-12-03 09:52",
+          "type": "建議",
+          "form": "引用轉發",
+          "summary": "Hamel 主張 AI benchmark 應該報告誤差範圍，但很少有 benchmark 這樣做。他引用 Florian Brand 的觀察：就算有報告，多數人也會忽略，顯示 AI 領域仍缺乏數據素養。",
+          "why": "點出比較模型分數時常見的忽略：沒看不確定性就排名。",
+          "learn": [
+            "比較模型時要看分數的誤差範圍",
+            "排名差距小於誤差範圍時，不宜直接判定誰比較好"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-03"
+        },
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2128516607362453962",
+          "post_id": "2128516607362453962",
+          "datetime": "2026-12-03 23:47",
+          "type": "建議",
+          "form": "串文",
+          "summary": "Philipp Schmid 整理大家用 Gemini 4 Neon 做效能優化的案例，範圍從 Linux 開機程式到自訂 GPU kernel，例如縮短開機時間、加快推論引擎、縮小 Electron 應用程式體積。他的建議是給模型一個明確的目標和可以驗證進度的方法，模型能測量自己的改動後，就能讓自動研究迴圈自己跑。串文第二則附上他啟動優化迴圈用的提示範本。",
+          "why": "除了案例，還給出可直接套用的提示範本，說明怎麼讓 AI 做可量化的優化。",
+          "learn": [
+            "讓 AI 做效能優化時，先指定要優化的指標和測量指令",
+            "每次改動後重新測量，只保留有改善且通過測試的改動",
+            "提示範本可以搭配 /goal 或 /swarm 使用"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04_to_2026-12-06",
+      "file": "researchers/2026-12-04_to_2026-12-06-ai-researchers.md",
+      "title": "AI 研究員貼文：2026-12-04 至 2026-12-06",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "note": null,
+      "summary": "本期從主名單 35 位 AI 研究員的貼文中，記錄 5 篇 AI 相關建議或研究文章（建議 4 篇、研究 1 篇），作者：@HamelHusain、@_philschmid、@rasbt。依發文時間排序，不排名。",
+      "posts": [
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2128552523883852268",
+          "post_id": "2128552523883852268",
+          "datetime": "2026-12-04 02:10",
+          "type": "建議",
+          "form": "引用轉發",
+          "summary": "Hamel 列出 Florian Brand 稽核 benchmark 超過 1 萬小時後，在熱門 benchmark 中最常見的三種錯誤：評分器沒有和模型適當隔離，模型可能作弊甚至覆寫評分器；使用被削弱或不適合該模型的 harness；為了防止查答案而限制網路，反而影響模型正常發揮。",
+          "why": "把 benchmark 常見缺陷整理成三點，可以直接拿來檢查自己或別人的評測設定。",
+          "learn": [
+            "評分器要和受測模型隔離，避免被竄改",
+            "harness 會影響分數，要確認它適合受測模型",
+            "限制網路等防作弊設計也可能扭曲結果"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-04"
+        },
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2128680354659831904",
+          "post_id": "2128680354659831904",
+          "datetime": "2026-12-04 10:38",
+          "type": "建議",
+          "form": "引用轉發",
+          "summary": "Hamel 建議在依賴一個 AI benchmark 之前，至少先看一條執行軌跡（trace），因為這總是能透露重要資訊。他和 Florian Brand 展示一條 DeepSWE 的真實軌跡，說明它如何大幅改變他們對這個 benchmark 的理解。",
+          "why": "提供一個成本很低的 benchmark 檢查方法：先讀實際執行紀錄。",
+          "learn": [
+            "看 benchmark 分數前，先讀至少一條 agent 執行軌跡",
+            "軌跡能揭露題目、評分或 harness 的問題"
+          ],
+          "limit": "具體發現在貼文附的影片中，這次沒有觀看影片。",
+          "is_article": false,
+          "date": "2026-12-04"
+        },
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2128766079128473762",
+          "post_id": "2128766079128473762",
+          "datetime": "2026-12-04 16:19",
+          "type": "建議",
+          "form": null,
+          "summary": "Philipp Schmid 介紹 Gemini API 新增的對話中途系統指令：新增 system_input 步驟，可以在任何一輪修改指令或增減工具，先前的對話仍保留快取。用途包括在規劃轉實作時調整代理、按需加入新的 MCP 工具、使用者登入後才開放寫信等工具、服務故障時暫時移除工具，以及套用對話中才發現的限制。",
+          "why": "說明一個新 API 功能的具體用法，對開發 agent 的人有直接參考價值。",
+          "learn": [
+            "可以在對話中途改變系統指令或工具，不必重開對話",
+            "先前輪次保持快取，有助於控制成本",
+            "適合依登入狀態、故障或新發現的限制動態調整代理能力"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-04"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2128877203689521377",
+          "post_id": "2128877203689521377",
+          "datetime": "2026-12-04 23:40",
+          "type": "研究",
+          "form": "串文",
+          "summary": "Raschka 解說 Qwen4-35B-A3B 的架構：40 層中有 30 層用 Gated DeltaNet，另外 10 層從完整的 gated attention 改成 Qwen Sparse Attention；名稱上的 35B 容易誤解，因為它另外用了 20B 的 n-gram 表。他在 DGX Spark 上用 llama.cpp 比較 Qwen4 和 Qwen3.8-27B 的生成速度、提示處理速度和記憶體用量。串文後續補充 n-gram 表多用的記憶體，以及可以用 llama.cpp 的 --lazy-mode 把它放到 SSD 而不明顯拖慢速度。",
+          "why": "同時有架構解說和自己的實測，並附上降低記憶體用量的具體設定。",
+          "learn": [
+            "Qwen4 的混合注意力設計和 n-gram 表對參數量的影響",
+            "比較本地模型時，同時看生成速度、提示處理速度和記憶體",
+            "用 --lazy-mode on 可以把 n-gram 表放到 SSD，減少記憶體占用"
+          ],
+          "limit": "架構圖在貼文附圖中，這次沒有讀圖。",
+          "is_article": false,
+          "date": "2026-12-04"
+        },
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2128926308830748793",
+          "post_id": "2128926308830748793",
+          "datetime": "2026-12-05 02:56",
+          "type": "建議",
+          "form": "引用轉發",
+          "summary": "Hamel 指出很多熱門 AI benchmark 沒有使用合適的 harness，導致分數有缺陷。他舉例 Florian Brand 修正 AutomationBench 後，這個 benchmark 立刻就飽和了。",
+          "why": "用具體案例說明 harness 對 benchmark 分數的影響。",
+          "learn": [
+            "benchmark 分數可能反映 harness 的問題，而不只是模型能力",
+            "修正評測設定後，模型可能早已達到 benchmark 的上限"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07_to_2026-12-09",
+      "file": "researchers/2026-12-07_to_2026-12-09-ai-researchers.md",
+      "title": "AI 研究員貼文：2026-12-07 至 2026-12-09",
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "note": null,
+      "summary": "本期從主名單 35 位 AI 研究員的貼文中，記錄 4 篇 AI 相關建議或研究文章（建議 3 篇、研究 1 篇），作者：@mycharmspace、@giffmana、@_philschmid、@rasbt。依發文時間排序，不排名。",
+      "posts": [
+        {
+          "handle": "mycharmspace",
+          "name": "Tianyi Zhang",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/mycharmspace/status/2129810052353823104",
+          "post_id": "2129810052353823104",
+          "datetime": "2026-12-07 13:27",
+          "type": "建議",
+          "form": null,
+          "summary": "Tianyi Zhang 分享一個實例：他在 Antigravity 中請 Gemini 4 Neon 優化舊款 M2 Ultra Mac Studio 上 Inkling-2-Mini 的本地推論。一個提示之後，模型整夜跑了幾十輪優化實驗，寫出約 2 萬行 Metal 和 C++ kernel，解碼速度達到每秒 140 到 180 個 token。貼文列出三項關鍵做法，包括用位元移位做無損反量化、改善 MoE 排程，以及全程在 Metal 上做推測解碼。",
+          "why": "具體展示讓 AI 針對舊硬體做底層效能優化的流程和成果，也列出技術手段。",
+          "learn": [
+            "給 AI 一個可測量的效能目標，讓它反覆實驗和驗證",
+            "舊硬體缺少低精度運算支援時，可以用位元運算繞過",
+            "用固定的數值正確性測試確認優化沒有破壞結果"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-07"
+        },
+        {
+          "handle": "giffmana",
+          "name": "Lucas Beyer",
+          "org": "Meta AI",
+          "language": "英文",
+          "url": "https://x.com/giffmana/status/2130396870081998854",
+          "post_id": "2130396870081998854",
+          "datetime": "2026-12-09 04:19",
+          "type": "建議",
+          "form": "引用轉發",
+          "summary": "Lucas Beyer 回應一篇看遍 NeurIPS 第一天約 2000 張海報的整理，分享他以前逛研討會的方法：走完整個海報區，快速看過所有海報的標題和圖。這樣可以掌握各子領域的大趨勢，尤其是自己專長以外的領域。他也補充，現在變化比發表週期快很多，不確定這方法是否仍然最好。",
+          "why": "提供一個掌握研究趨勢的學習方法，也誠實說明它的限制。",
+          "learn": [
+            "逛研討會時可以全面瀏覽海報標題和圖，掌握領域趨勢",
+            "這個方法特別適合了解自己專長以外的領域"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-09"
+        },
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2130539342699667668",
+          "post_id": "2130539342699667668",
+          "datetime": "2026-12-09 13:45",
+          "type": "建議",
+          "form": null,
+          "summary": "Philipp Schmid 分享他的演講：刪掉 agent harness 的 90% 之後發生什麼事。他的觀察是每次模型變得更聰明，先前搭建的一半鷹架就不再需要；他把自己的 agent 精簡到只剩 1 個 bash 工具和 574 個 token 的系統指令。",
+          "why": "提醒隨著模型進步要重新檢查 agent 的鷹架，避免保留不必要的複雜度。",
+          "learn": [
+            "模型能力提升後，重新評估 harness 裡哪些部分已經不需要",
+            "agent 可以精簡到很少的工具和很短的系統指令"
+          ],
+          "limit": "詳細內容在演講影片中，這次沒有觀看影片。",
+          "is_article": false,
+          "date": "2026-12-09"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2130668790702825665",
+          "post_id": "2130668790702825665",
+          "datetime": "2026-12-09 22:20",
+          "type": "研究",
+          "form": null,
+          "summary": "Raschka 把 OpenAI 提出作為 LLM 進展指標的預訓練 loss，和 Artificial Analysis Progress Index 畫在一起，觀察後訓練的貢獻。從 GPT-4o 到 GPT-5.2，基礎 loss 幾乎沒變，但 benchmark 分數大幅上升，他稱之為推理加 RLVR 的時代。他也指出預訓練仍影響整體斜率，而且基礎 loss 最近又開始改善。",
+          "why": "用圖表分析預訓練和後訓練各自對模型進步的貢獻。",
+          "learn": [
+            "預訓練 loss 和 benchmark 表現不一定同步變化",
+            "後訓練（推理、RLVR）可以在基礎 loss 變化不大時大幅提升能力"
+          ],
+          "limit": "圖表在貼文附圖中，這次沒有讀圖，總結根據貼文文字。",
+          "is_article": false,
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10_to_2026-12-12",
+      "file": "researchers/2026-12-10_to_2026-12-12-ai-researchers.md",
+      "title": "AI 研究員貼文：2026-12-10 至 2026-12-12",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "note": null,
+      "summary": "本期從主名單 35 位 AI 研究員的貼文中，記錄 8 篇 AI 相關建議或研究文章（建議 5 篇、研究 3 篇），作者：@rasbt、@HamelHusain、@pushmeet、@bcherny、@_philschmid。依發文時間排序，不排名。",
+      "posts": [
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2130723116418818238",
+          "post_id": "2130723116418818238",
+          "datetime": "2026-12-10 01:55",
+          "type": "建議",
+          "form": null,
+          "summary": "Raschka 回答：既然 agent 能寫程式，還值得學寫程式嗎？他認為理解工具本身和領域知識，能從 agent 得到更多。他建議雙管齊下：一是理解程式和基礎知識，才能問對問題、培養判斷力、把 agent 導向正確方向；二是學會和 agent 一起開發，用來自動化繁瑣的部分、加快速度。",
+          "why": "直接回應開發者常見的疑問，並給出具體的學習方向。",
+          "learn": [
+            "懂程式基礎有助於問對問題、判斷 agent 的產出",
+            "同時學習如何和 agent 協作開發"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-10"
+        },
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2130821580955750771",
+          "post_id": "2130821580955750771",
+          "datetime": "2026-12-10 08:27",
+          "type": "建議",
+          "form": null,
+          "summary": "Hamel 認為做產品 evals 不該過度依賴工具，重點是流程，例如資料分析，因為 evals 不是工具問題。過度依賴工具會成為拐杖，尤其現在有 coding agent 可以為產品客製。他認為有幫助的基礎設施是存放和分析軌跡的資料庫，其他工具要保持懷疑，真的必要時才逐步加入。",
+          "why": "提醒做 evals 的人把力氣放在看資料和分析，而不是找工具。",
+          "learn": [
+            "evals 的核心是看資料、分析流程，不是工具",
+            "用資料庫保存和分析軌跡就很有幫助",
+            "其他工具等確定必要時再逐步加入"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-10"
+        },
+        {
+          "handle": "pushmeet",
+          "name": "Pushmeet Kohli",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/pushmeet/status/2131026728667516978",
+          "post_id": "2131026728667516978",
+          "datetime": "2026-12-10 22:02",
+          "type": "研究",
+          "form": null,
+          "summary": "Pushmeet Kohli 介紹 Google DeepMind 發布的 AlphaFold Kinome，用來找出細胞內蛋白質開關由哪些激酶控制。目前超過 95% 的磷酸化位點還不知道由哪個激酶控制，因為實驗測定又慢又貴。他表示這是第一個表現超過濕實驗胜肽篩選的 AI 模型，能把激酶候選清單縮短近三分之二，並附上信心分數。預測結果會和 EMBL-EBI 一起放進 AlphaFold Database。",
+          "why": "記錄 AI 在生物學基礎問題上的研究成果，並說明模型輸出怎麼協助實驗。",
+          "learn": [
+            "激酶和磷酸化位點的對應關係是理解細胞運作的關鍵，但實驗難以全面測定",
+            "模型的信心分數能告訴研究者哪些預測可以信任",
+            "預測結果公開在 AlphaFold Database，可用來縮小實驗範圍"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-10"
+        },
+        {
+          "handle": "bcherny",
+          "name": "Boris Cherny",
+          "org": "Anthropic（Claude）",
+          "language": "英文",
+          "url": "https://x.com/bcherny/status/2131105499487887415",
+          "post_id": "2131105499487887415",
+          "datetime": "2026-12-11 03:15",
+          "type": "建議",
+          "form": "引用轉發",
+          "summary": "Boris Cherny 分享他使用 Claude Duet 的方式：散步時和 Duet 討論待辦清單，回來時 Claude 已經做好 PR，或程式碼已經合併可用。他也能在同一個對話串裡啟動 Project 或 Claude Code 工作階段，或查看電腦上正在執行的工作階段。",
+          "why": "作者本人描述一個具體的主動式代理工作流，可以參考怎麼把零碎時間交給代理。",
+          "learn": [
+            "利用散步等零碎時間和代理整理待辦，讓它接著執行",
+            "在同一個對話串中啟動或查看不同的代理工作階段"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-11"
+        },
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2131239567093305809",
+          "post_id": "2131239567093305809",
+          "datetime": "2026-12-11 12:08",
+          "type": "建議",
+          "form": "串文",
+          "summary": "Philipp Schmid 認為把輸出並排比較，比叫 agent「改好一點」容易得多。他現在請 Gemini 4 Neon 做一個小型投票和留言應用，用來比較視覺、文件、程式、提示、結果和 evals。他把這稱為個人版 RLHF，從 2 個輸出開始通常就夠，一輪具體回饋比一直要求「改好一點」更有訊號。串文第二則附上起始提示。",
+          "why": "提供一個可直接套用的提示和流程，改善和 agent 反覆修改的效率。",
+          "learn": [
+            "讓 agent 產生多個版本，做成不顯示標籤的並排比較介面",
+            "用投票和留言給出具體偏好，取代模糊的「改好一點」",
+            "起始提示：產生 N 個不同版本，建立本地小應用並排比較，加上快速標籤和留言框"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-11"
+        },
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2131341530501877865",
+          "post_id": "2131341530501877865",
+          "datetime": "2026-12-11 18:53",
+          "type": "建議",
+          "form": null,
+          "summary": "Philipp Schmid 介紹 Gemini Transcribe 1 和 Gemini Transcribe Live 1，並列出四個一下午就能做出來的應用：多人通話筆記（15 分鐘內的錄音可從混合音軌分出最多 8 位說話者）、專業領域轉錄（可傳入最多 1,000 個自訂詞彙）、電話語音代理（透過 Live API 處理吵雜的 8 kHz 通話）、語音筆記和聽寫（開啟 Smart 模式整理說到一半的自我修正）。",
+          "why": "把新模型的能力對應到具體可做的應用，並附上關鍵限制。",
+          "learn": [
+            "依說話者分離、自訂詞彙、串流和 Smart 模式，分別適合哪些應用",
+            "批次轉錄支援多語言，單一檔案可處理很長的錄音"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-11"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2131404621071413378",
+          "post_id": "2131404621071413378",
+          "datetime": "2026-12-11 23:03",
+          "type": "研究",
+          "form": null,
+          "summary": "Raschka 評論外界對 Anthropic model 7 的討論：圖表顯示它因為循環式 looped transformer 架構，在不用思維鏈（CoT）時效能大幅提升。他認為 looped transformer 確實有幫助，但這不是新突破，幾個月前的 Astra 也是 looped 架構。他也指出這不代表 CoT 已死，looped transformer 再加上 CoT 推理，效果可能更好。",
+          "why": "釐清 looped transformer 和思維鏈的關係，避免誤讀效能圖表。",
+          "learn": [
+            "looped transformer 在潛在空間中增加運算，可能提升不用 CoT 時的表現",
+            "比較模型時要確認圖表是否排除了 CoT",
+            "looped 架構和 CoT 可以並用"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-11"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2131546655342362767",
+          "post_id": "2131546655342362767",
+          "datetime": "2026-12-12 08:28",
+          "type": "研究",
+          "form": "引用轉發、串文",
+          "summary": "Raschka 整理 Inkling 2 Mini Base 基礎模型的模型卡資訊：24 層中中間 12 層以共享權重執行 3 次、MoE 每個 token 使用 128 個專家中的 8 個、混合局部和全域注意力，checkpoint 可在一台 DGX Spark 上執行。他認為基礎模型適合作為研究素材，觀察 loop 的好處在預訓練後已經出現多少、後訓練又增加多少。串文後續附上他自己測試 loop 次數對解碼速度的影響。",
+          "why": "整理基礎模型的架構細節，並提出可以研究的問題和實測數據。",
+          "learn": [
+            "looped transformer 共享權重重複執行的設計",
+            "基礎模型 checkpoint 可用來區分預訓練和後訓練的貢獻",
+            "loop 次數增加會降低解碼速度，作者實測 1 次、2 次、3 次的速度依序下降"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_to_2026-12-15",
+      "file": "researchers/2026-12-13_to_2026-12-15-ai-researchers.md",
+      "title": "AI 研究員貼文：2026-12-13 至 2026-12-15",
+      "start": "2026-12-13",
+      "end": "2026-12-15",
+      "note": null,
+      "summary": "本期從主名單 35 位 AI 研究員的貼文中，記錄 1 篇 AI 相關建議或研究文章（建議 1 篇、研究 0 篇），作者：@OfficialLoganK。依發文時間排序，不排名。",
+      "posts": [
+        {
+          "handle": "OfficialLoganK",
+          "name": "Logan Kilpatrick",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/OfficialLoganK/status/2132190247186489765",
+          "post_id": "2132190247186489765",
+          "datetime": "2026-12-14 03:05",
+          "type": "建議",
+          "form": null,
+          "summary": "Logan Kilpatrick 指出使用 AI 最大的陷阱之一，是最後產出更多粗糙的東西，而不是把作品的品質和工藝提升 10 倍。他認為 2027 年的每個產品都應該有頂級的工藝、設計和用心。",
+          "why": "提醒用 AI 的人把目標放在提升品質，而不是增加產出數量。",
+          "learn": [
+            "用 AI 時檢查自己是在提高品質，還是只是產出更多內容"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16_to_2026-12-18",
+      "file": "researchers/2026-12-16_to_2026-12-18-ai-researchers.md",
+      "title": "AI 研究員貼文：2026-12-16 至 2026-12-18",
+      "start": "2026-12-16",
+      "end": "2026-12-18",
+      "note": null,
+      "summary": "本期從主名單 35 位 AI 研究員的貼文中，記錄 6 篇 AI 相關建議或研究文章（建議 3 篇、研究 3 篇），作者：@giffmana、@aidan_mclau、@_philschmid、@HamelHusain、@rasbt。依發文時間排序，不排名。",
+      "posts": [
+        {
+          "handle": "giffmana",
+          "name": "Lucas Beyer",
+          "org": "Meta AI",
+          "language": "英文",
+          "url": "https://x.com/giffmana/status/2133230508230181293",
+          "post_id": "2133230508230181293",
+          "datetime": "2026-12-16 23:59",
+          "type": "研究",
+          "form": "引用轉發",
+          "summary": "Lucas Beyer 解讀 Physical Intelligence 的 π₁ 機器人模型技術報告。他說明模型先用對比、描述，以及動作和定位損失預訓練自己的 NaViT-g/16 視覺編碼器，再結合只處理語言的 Qwen3-8B，依序預測兩層推理、動作、用於未來影片預測的 VAE 潛在表示，以及強化學習價值。他認為這是不錯的模型，技術報告也寫得很詳細。",
+          "why": "由研究者拆解新機器人模型的訓練方式和組成，比單純轉述發布消息更有內容。",
+          "learn": [
+            "機器人模型可以同時用對比、描述、動作和定位損失預訓練視覺編碼器",
+            "同一個模型可以同時預測推理、動作、未來影片和價值",
+            "讀技術報告時可以從預訓練目標和預測目標理解模型設計"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-16"
+        },
+        {
+          "handle": "aidan_mclau",
+          "name": "Aidan McLaughlin",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/aidan_mclau/status/2133441843681726678",
+          "post_id": "2133441843681726678",
+          "datetime": "2026-12-17 13:59",
+          "type": "建議",
+          "form": null,
+          "summary": "Aidan McLaughlin 觀察：問自己「為什麼不能多 100 倍」的建設、算力、資料、速度等，效果好得驚人；但問自己「為什麼不能多 100 倍」的賭注、點子、專案、關注方向，效果卻差得驚人。",
+          "why": "用對比指出擴大規模適合用在資源，不適合用在分散注意力的方向。",
+          "learn": [
+            "擴大資源投入和增加專案數量是不同的事",
+            "資源可以放大，但同時進行的方向不宜過度增加"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-17"
+        },
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2133468323325325703",
+          "post_id": "2133468323325325703",
+          "datetime": "2026-12-17 15:44",
+          "type": "建議",
+          "form": null,
+          "summary": "Philipp Schmid 整理 Gemini Decisions API 的能力：支援文字、圖片、影片、音訊、PDF；提供三種判斷形式，yes/no 判斷、2 到 255 個固定選項的選擇、有順序的評分規準（建議 2 到 10 級）；一次能處理大量問題。他提到指南有 9 個多模態範例，在網址後加 .md 就能給 agent 閱讀。",
+          "why": "條列新 API 的判斷類型和使用方式，對想把模型用在分類或評分的開發者有幫助。",
+          "learn": [
+            "決策類 API 的三種輸出形式和適用情境",
+            "文件網址加 .md 可以取得適合 agent 閱讀的版本"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-17"
+        },
+        {
+          "handle": "HamelHusain",
+          "name": "Hamel Husain",
+          "org": "OpenAI",
+          "language": "英文",
+          "url": "https://x.com/HamelHusain/status/2133598108437316080",
+          "post_id": "2133598108437316080",
+          "datetime": "2026-12-18 00:20",
+          "type": "建議",
+          "form": "X Article 長文",
+          "summary": "Hamel Husain 和 Antaripa Saha 合寫的長文，指出很多人誤用 AI benchmark，甚至拿來取代產品專屬的 evals。文章說明 benchmark 背後的利益誘因，並教讀者透過閱讀 agent 軌跡快速稽核 benchmark：例如 benchmark 接近飽和時先看失敗案例、優先看重複執行分數差異大的題目、檢查 harness 設定和評分器是否檢查了提示中沒寫的規則。文章用 DeepSWE、OSWorld、RTEB、NVIDIA Open-SWE、GDPx 的實際案例，展示提示和宣稱不符、評分器誤判、agent 作弊、答案錯誤、分數報告掩蓋差異等問題。",
+          "why": "完整的 benchmark 稽核教學，有方法、有優先順序，也有多個真實案例，適合要選模型或建立 evals 的開發者。",
+          "learn": [
+            "公開 benchmark 適合粗略了解模型能力，產品決策要靠自己的 evals",
+            "讀少數幾條軌跡就能檢查 benchmark，不必自己重跑",
+            "挑選要讀的軌跡的經驗法則，例如先看失敗、高變異和異常的執行",
+            "常見問題類型：評分器錯誤、agent 作弊、資料錯誤、報告方式掩蓋變異或逾時"
+          ],
+          "limit": null,
+          "is_article": true,
+          "date": "2026-12-18"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2133619835279925577",
+          "post_id": "2133619835279925577",
+          "datetime": "2026-12-18 01:46",
+          "type": "研究",
+          "form": "引用轉發",
+          "summary": "Raschka 回應讀者指出的問題：他先前用 Artificial Analysis 主指數比較 Kimi K3.1 Pro 和 DeepSeek-V4.1-Flash-1214，但該評測設定有 context 壓縮（compaction）的問題。他深入研究後寫了澄清文章，並指出如果只看使用各自原生 harness 的程式 benchmark，DeepSeek 甚至領先。他也提醒 DeepSeek V4.1 Flash 比 Kimi 小 4.5 倍。",
+          "why": "示範如何追查 benchmark 設定差異，以及比較模型時要考慮評測條件和模型大小。",
+          "learn": [
+            "benchmark 的 context 壓縮設定會影響結果",
+            "比較模型時可以看使用原生 harness 的結果",
+            "比較時把模型大小納入考量"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-18"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2133918364170965102",
+          "post_id": "2133918364170965102",
+          "datetime": "2026-12-18 21:32",
+          "type": "研究",
+          "form": "X Article 長文",
+          "summary": "Raschka 的長文解說 Mistral 5 Flash 和 Mistral 5 Nano 的架構。兩者是混合架構，大部分層使用線性注意力的 Gated DeltaProduct，少數層使用結合多查詢注意力和稀疏注意力的 softmax 注意力；MoE 部分採用加上捷徑連接的 Latent MoE，讓多數專家能和注意力平行運算。文章也比較它們和 DeepSeek V4.1 Flash 的 benchmark 表現，並實測 Nano 在 DGX Spark 上的速度和記憶體用量。",
+          "why": "詳細的架構解說，搭配圖示說明和本地實測，適合想理解最新開放模型設計的人。",
+          "learn": [
+            "混合架構中線性注意力和稀疏 softmax 注意力如何搭配",
+            "Gated DeltaProduct 和 Gated DeltaNet 的差別",
+            "Shortcut Latent MoE 如何讓專家和注意力平行運算",
+            "本地執行時 context 長度對記憶體用量的影響"
+          ],
+          "limit": "長文內文已完整讀取；圖表本身沒有另外解讀。",
+          "is_article": true,
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19_to_2026-12-20",
+      "file": "researchers/2026-12-19_to_2026-12-20-ai-researchers.md",
+      "title": "AI 研究員貼文：2026-12-19 至 2026-12-20（統計到 12/20）",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "note": "統計到 12/20",
+      "summary": "本期從主名單 35 位 AI 研究員的貼文中，記錄 5 篇 AI 相關建議或研究文章（建議 1 篇、研究 4 篇），作者：@mlpowered、@DrJimFan、@_philschmid、@rasbt。依發文時間排序，不排名。",
+      "posts": [
+        {
+          "handle": "mlpowered",
+          "name": "Emmanuel Ameisen",
+          "org": "Anthropic（Claude）",
+          "language": "英文",
+          "url": "https://x.com/mlpowered/status/2134007404182532575",
+          "post_id": "2134007404182532575",
+          "datetime": "2026-12-19 03:26",
+          "type": "研究",
+          "form": "引用轉發",
+          "summary": "Emmanuel Ameisen 介紹一項可解釋性研究案例，說明如何調和兩個看似矛盾的事實：神經元看起來各自對應清楚的概念，但模型儲存的事實比神經元數量還多。研究發現許多事實似乎並不對應到清楚的神經元，甚至不是對應到行為一致的一組神經元。",
+          "why": "用簡短方式說明模型如何儲存大量事實的研究發現。",
+          "learn": [
+            "神經元數量不是模型能儲存事實數量的上限",
+            "解讀模型內部時，不能假設每個事實都對應到清楚的神經元"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-19"
+        },
+        {
+          "handle": "DrJimFan",
+          "name": "Jim Fan",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/DrJimFan/status/2134010475092566277",
+          "post_id": "2134010475092566277",
+          "datetime": "2026-12-19 03:38",
+          "type": "研究",
+          "form": "引用轉發",
+          "summary": "Jim Fan 介紹人形機器人基礎模型 SuperSonic，主打開箱即用、零樣本在真實環境運作，並表示會全部開源。他說明 SuperSonic 讓前沿 LLM agent 具備全身控制能力，並分享把負責推理的 System 2 和高頻的 System 0 控制結合起來的做法。",
+          "why": "介紹機器人基礎模型的研究成果和系統分層的設計概念。",
+          "learn": [
+            "人形機器人可以把移動、操作等能力整合在單一政策中",
+            "把高階推理和低階高頻控制銜接，是機器人系統的設計重點"
+          ],
+          "limit": "較完整的說明在被引用的串文和影片中，這次沒有逐則讀取該串文。",
+          "is_article": false,
+          "date": "2026-12-19"
+        },
+        {
+          "handle": "_philschmid",
+          "name": "Philipp Schmid",
+          "org": "Google DeepMind（Gemini）",
+          "language": "英文",
+          "url": "https://x.com/_philschmid/status/2134105894296444929",
+          "post_id": "2134105894296444929",
+          "datetime": "2026-12-19 09:57",
+          "type": "建議",
+          "form": null,
+          "summary": "Philipp Schmid 整理目前 Gemini 模型系列的定位：helium 適合快速的日常代理和聊天，neon 適合寫程式和複雜工作，carbon 適合最深入的長時間除錯，titanium 是前沿資安模型。他也說明 helium 拿掉了「4」，hydrogen 和 argon 已是上一代，建議用 helium 取代 hydrogen，用 carbon 或 neon 取代 argon。",
+          "why": "幫開發者快速判斷不同任務該選哪個模型。",
+          "learn": [
+            "依任務類型選擇 Gemini 模型",
+            "新舊型號的對應關係"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-19"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2134293493237362854",
+          "post_id": "2134293493237362854",
+          "datetime": "2026-12-19 22:23",
+          "type": "研究",
+          "form": null,
+          "summary": "Raschka 介紹他的新文章，整理最近幾週 LLM 和 AI 的重點，共 14 個主題，包括 10 月發布的開放權重模型架構、從完整注意力轉向混合注意力的趨勢、預訓練是否停滯、開放權重模型和閉源模型的差距、Qwen4 在 DGX Spark 上的測試和節省記憶體的方法、從預訓練 loss 曲線看後訓練、looped transformer 與不用思維鏈的推理等。",
+          "why": "一份近期 LLM 架構和研究議題的索引，可以依主題找延伸閱讀。",
+          "learn": [
+            "近期開放權重模型的架構趨勢",
+            "可以從預訓練 loss 曲線觀察後訓練的貢獻",
+            "本地執行大模型時節省記憶體的方向"
+          ],
+          "limit": "文章本身在外部連結，這次只讀了貼文列出的主題。",
+          "is_article": false,
+          "date": "2026-12-19"
+        },
+        {
+          "handle": "rasbt",
+          "name": "Sebastian Raschka",
+          "org": "其他研究者",
+          "language": "英文",
+          "url": "https://x.com/rasbt/status/2134631401547002050",
+          "post_id": "2134631401547002050",
+          "datetime": "2026-12-20 20:46",
+          "type": "研究",
+          "form": null,
+          "summary": "Raschka 測試 Meta 新發布的開放權重模型 Muse Glimmer 1.5。架構和 1.0 相同，只把 context 長度增加到 1M。他在 DGX Spark 上試用，覺得品質不錯但速度慢，這對稠密模型來說可以預期。記憶體用量和 Qwen4 30B A3B 相近；雖然 Muse 每秒產生的 token 數明顯較快，但 Artificial Analysis 顯示它輸出的 token 也多很多，所以實際完成任務的速度可能差不多。",
+          "why": "本地模型實測，並指出比較速度時要考慮輸出 token 數量。",
+          "learn": [
+            "比較模型速度時，每秒 token 數不等於完成任務的實際時間",
+            "稠密模型和 MoE 模型在本地執行的速度差異",
+            "記憶體用量相近不代表速度相近"
+          ],
+          "limit": null,
+          "is_article": false,
+          "date": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}
