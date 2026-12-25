@@ -9357,5 +9357,476 @@
         "limit": null
       }
     ]
+  },
+  {
+    "id": "2026-12-22_to_2026-12-24",
+    "file": "top10/2026-12-22_to_2026-12-24-ai-apps-top10.md",
+    "title": "2026-12-22 ～ 2026-12-24 熱門 AI 應用文章 Top 10",
+    "start": "2026-12-22",
+    "end": "2026-12-24",
+    "summary": "本期 10 則入選文章在 A、B 兩類各佔 5 則，涵蓋簡中、英文、日文三語。A 類聚焦於新版本模型升級後的 Harness 調整——包含 Claude 5.6 API 的思考與前綴校驗變更、官方斜線指令自律流程、跨供應商可攜式 `AGENTS.md` 架構與 Antigravity 遷移指令；B 類則集中在設計、3D 建模與短影片工作流，共通做法都是為 Agent 加上「完成前視覺／逐幀或自我驗證迴圈」，而不是只靠一次提示詞抽卡。開發者可優先試做 `AGENTS.md` 單一來源整理，或為既有專案加上獨立驗證技能。",
+    "posts": [
+      {
+        "rank": 1,
+        "author": "OLDPANN",
+        "url": "https://x.com/OLDPANN/status/2135286158473220361",
+        "post_id": "2135286158473220361",
+        "date": "2026-12-22",
+        "datetime": "2026-12-22 16:07",
+        "language": "簡中",
+        "is_article": true,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A1",
+        "subcategory_name": "工具與實測",
+        "summary": "系統整理 Anthropic 剛發布的 Claude Opus 5.6 與 Sonnet 5.6 官方提示詞、API 與遷移指南，逐項說明 5 檔思考強度（預設 medium）、Adaptive Thinking 不可再手動關閉、Agentic Coding 輸出上限建議設為 128K、對話歷史前綴完整性校驗、思考摘要改為完成後整段回傳、`stop_reason`（`schema_enforcement_failed` 與 `refusal`）處理與 30 天資料留存規範。",
+        "why": "直接整理第一手官方技術文件並點出會造成 HTTP 400 或誤判逾時的破壞性變更，符合 C1、C2、C3、C6、C7。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 95,
+        "learn": [
+          "先從 `effort=medium` 開始基準測試，並對低延遲場景評估 `low` 檔位或極簡思考提示詞，避免直接拉滿思考強度推高成本",
+          "將舊版關閉思考的 API 設定改為 Adaptive Thinking，並在 Agentic Coding 將 `max_tokens` 設為 128000 搭配串流輸出",
+          "保留回傳的 `thinking` block 與對話前綴原樣，改以追加訊息更新任務需求，並把空的 `thinking_delta` 事件視為連線存活訊號",
+          "生產環境改以檢查 `stop_reason`（而非僅看 HTTP 200）處理結構化輸出失敗與拒答，並在切換 Opus 5.6 前確認 30 天資料留存合規性"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 2,
+        "author": "whatislovv_",
+        "url": "https://x.com/whatislovv_/status/2135368874409251098",
+        "post_id": "2135368874409251098",
+        "date": "2026-12-22",
+        "datetime": "2026-12-22 21:36",
+        "language": "英文",
+        "is_article": true,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A2",
+        "subcategory_name": "提示詞與技巧",
+        "summary": "拆解 Claude Code 團隊放棄長期路線圖後的 6 個工作習慣（改用單一目標檔、寫程式前先拿 3 個答案、先定義完成線、交辦後轉下一題、找出等待瓶頸、把每個 bug 轉成測試），為每個習慣寫出可直接貼上的提示詞，並附作者在自己專案實跑 `/eval-builder` 抓出 4 個舊 bug 的紀錄與來源清單。",
+        "why": "把抽象的團隊實踐轉成 6 套跨工具可貼上的提示詞，並附上實際在自家 repo 執行的驗證結果與來源引用，符合 C1、C2、C3、C6。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 95,
+        "learn": [
+          "用單一目標檔取代長週期路線圖，寫程式前先讓 Agent 釐清 3 個關鍵問題並寫下明確的完成驗收線",
+          "搭配 `/goal` 與 `/eval-builder` 將修過的歷史 bug 轉為可重複驗證的測試集，避免回歸問題反覆出現",
+          "把 6 組可直接貼上的提示詞套用到 Claude Code 或任何可讀 repo 的編碼 Agent，減少等待與返工"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 3,
+        "author": "hyu001225",
+        "url": "https://x.com/hyu001225/status/2135667864673960410",
+        "post_id": "2135667864673960410",
+        "date": "2026-12-23",
+        "datetime": "2026-12-23 17:24",
+        "language": "日文",
+        "is_article": true,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "將 Claude Code 官方內建斜線指令串成 4 階段自律運用流程——階段 1 用 `/goal`、`/verify`、`/code-review` 固定完成判定；階段 2 用 `/btw` 與 `/rewind` 保護主線與差分；階段 3 用 `/schedule` 與 `/remote-control` 脫離盯螢幕；階段 4 用 `/insights`、`/clear`、`/effort` 做週期盤點，並附官方文件連結與參數說明。",
+        "why": "全部使用官方標準指令且明確串出先後順序、參數與撤銷指令，開發者可直接照表建置，符合 C1、C2、C3、C6、C7。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 95,
+        "learn": [
+          "任務入口先以 `/effort` 對齊推論深度，再用 `/goal` 設定單行達成條件，搭配 `/verify` 實跑建置啟動與 `/code-review --fix` 完成收尾",
+          "執行中途遇到臨時查詢改用 `/btw` 提問，避免污染主線對話歷史，必要時用 `/rewind` 安全回退",
+          "透過 `/schedule` 與 `/remote-control` 降低盯終端時間，並定期以 `/insights` 與 `/clear` 盤點卡點、避免重複犯錯"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 4,
+        "author": "bebuu_ai",
+        "url": "https://x.com/bebuu_ai/status/2135744599734010044",
+        "post_id": "2135744599734010044",
+        "date": "2026-12-23",
+        "datetime": "2026-12-23 22:29",
+        "language": "英文",
+        "is_article": true,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "示範完全離線的本機 3D 建模堆疊——以 Qwen 4 35B（Q4 量化、512K 上下文、oMLX）搭配 Pi 代理框架與約 1.7 MB 的純 Rust 無頭 CAD／3D 引擎 Sculta，並安裝 `verification-before-completion` 技能強制 Agent 反覆檢查修正，從零產出可直接匯入 Unity／Blender 的 `.glb` 與 `.obj` 模型。",
+        "why": "清楚點出 Blender MCP 的上下文膨脹與渲染耗時痛點，提供完整的本機配置、開源引擎連結與技能安裝指令，並附上實作成果與執行數據，符合 C1、C2、C4、C6。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 95,
+        "learn": [
+          "用輕量無頭 3D 引擎 Sculta 取代重型 GUI 工具，讓編碼 Agent 透過腳本快速生成並匯出 `.glb`／`.obj` 資產",
+          "透過 `npx skills add https://github.com/obra/superpowers --skill verification-before-completion` 加入完成前自我驗證迴圈，彌補本機中小模型一次生成容易破圖的缺點",
+          "搭配本機量化模型與 Pi 框架，以零 API 費用執行高迭代次數的 3D 建模與比例微調"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 5,
+        "author": "0xkvro",
+        "url": "https://x.com/0xkvro/status/2135740702583599275",
+        "post_id": "2135740702583599275",
+        "date": "2026-12-23",
+        "datetime": "2026-12-23 22:13",
+        "language": "英文",
+        "is_article": true,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A3",
+        "subcategory_name": "工作流與 agent 自動化",
+        "summary": "提出「Switchboard Engineering」多供應商可攜式 Agent Harness 架構：把常駐規則統一放進 `AGENTS.md`（`CLAUDE.md` 只留一行 `@AGENTS.md`）、將跨工具技能以 6 個共通 frontmatter 欄位存在 `.agents/skills/`，並透過 `gate.py`（exit code 2 驗收閘門）、`sync.py`、`doctor.py` 與 CI 漂移檢查，讓 Claude Code、Codex 與 OpenCode 共用單一真實來源。",
+        "why": "提出完整的單一來源目錄結構、4 支腳本設計與 10 項跨工具遷移陷阱清單，可讓團隊在數分鐘內切換模型供應商而不遺失規則與技能，符合 C1、C2、C3、C4、C5。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "將專案規則集中於 `AGENTS.md`，並在 `CLAUDE.md` 僅保留 `@AGENTS.md`，避免 `CLAUDE.md` 遮蔽 `AGENTS.md` 的問題",
+          "在 `.agents/skills/` 中僅使用 6 個跨工具標準 frontmatter 欄位撰寫 `SKILL.md`，再以同步腳本產生各供應商設定目錄",
+          "建立以確定性 exit code 判定的 Stop 驗收閘門與 CI 漂移檢查，確保規則、技能與測試條件跨 Agent 工具一致"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 6,
+        "author": "Jackmudr",
+        "url": "https://x.com/Jackmudr/status/2135798682033532969",
+        "post_id": "2135798682033532969",
+        "date": "2026-12-24",
+        "datetime": "2026-12-24 02:04",
+        "language": "英文",
+        "is_article": true,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "指出編碼 Agent 做出來的介面動畫呆板生硬，主因是缺乏視覺回饋與動態設計規範，並精簡出兩個核心開源技能——`NiazMorshed2007/reanimate`（從網址／影片／GIF／Lottie 擷取參考、無頭瀏覽器逐幀比對修正）與 `LottieFiles/motion-design-skill`（補齊緩動曲線、節奏與視覺層級），附全域與 Claude Code 安裝指令及 3 套選用風格庫。",
+        "why": "直接解決前端與產品動畫「怎麼叫 AI 調順都不自然」的常見痛點，工具精簡、安裝指令明確且流程可跨 Agent 重現，符合 C1、C2、C3、C4、C5。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 93,
+        "learn": [
+          "安裝 `npx skills add NiazMorshed2007/reanimate -g`，讓編碼 Agent 透過無頭瀏覽器渲染並逐幀比對參考動畫，取代口頭要求「做順一點」",
+          "安裝 `npx skills add LottieFiles/motion-design-skill -g`，為專案建立一致的緩動曲線、元件時序與視覺層級規範",
+          "搭配真實動畫參考與有限次數的迭代上限，建立可重複的 UI 動態設計驗收流程"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 7,
+        "author": "JamesDa55049936",
+        "url": "https://x.com/JamesDa55049936/status/2135676791406940581",
+        "post_id": "2135676791406940581",
+        "date": "2026-12-23",
+        "datetime": "2026-12-23 18:00",
+        "language": "簡中",
+        "is_article": false,
+        "category": "A",
+        "category_name": "用法",
+        "subcategory": "A1",
+        "subcategory_name": "工具與實測",
+        "summary": "介紹 Google Antigravity 官方上線的 Claude Code 遷移指南，說明如何用 `/migrate-agent-settings` 與 `agy plugin import claude` 打包匯入 MCP Servers、Skills、Slash Commands、Subagents 與 `CLAUDE.md`，並點出不會改動原環境以及專案級設定、自動記憶、部分 Hooks 與權限規則仍需手動處理的邊界。",
+        "why": "附官方完整遷移教學連結、精確指令、5 項可自動遷移清單與未涵蓋項目的實務限制，符合 C1、C2、C5、C6、C7。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C6",
+            "name": "可信"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 88,
+        "learn": [
+          "在 Antigravity 中輸入 `/migrate-agent-settings` 掃描並匯入既有的 Claude Code MCP、Skills、Subagents 與全域規則",
+          "若有安裝 Claude Code 外掛，額外執行 `agy plugin import claude` 完成外掛遷移，且不影響原 Claude Code 設定",
+          "遷移後針對專案級設定、自動記憶、Hooks 與權限規則逐項手動補齊，避免行為落差"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 8,
+        "author": "yuranranliu",
+        "url": "https://x.com/yuranranliu/status/2135081198221508625",
+        "post_id": "2135081198221508625",
+        "date": "2026-12-22",
+        "datetime": "2026-12-22 02:33",
+        "language": "英文",
+        "is_article": true,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B3",
+        "subcategory_name": "設計與介面",
+        "summary": "以設計師離開 Figma、改用 AI 編碼 Agent 直接寫程式時誤用 `rebase` 覆蓋成果的親身經歷切入，將 `revert`、`reset`、`rebase` 等核心 Git 詞彙逐一對照 Figma 版本紀錄等熟悉操作，整理設計師在指令 AI 改版時不會說錯意圖的關鍵字表。",
+        "why": "切中設計師跨入 AI 寫碼工作流時「Agent 照字面做、但不是你想要的」的真實痛點，對照清楚且馬上能用，符合 C1、C2、C3、C5。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "區分 `revert`（保留歷史、新增一筆還原提交）與 `reset`／`rebase`，避免對 AI 下錯詞導致已完成的介面改動被覆蓋",
+          "用 Figma 版本紀錄的思維模型對照 Git 指令，與 AI 編碼 Agent 協作前端排版時更精準地表達回退與分支意圖"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 9,
+        "author": "woodxbt",
+        "url": "https://x.com/woodxbt/status/2135151437453631831",
+        "post_id": "2135151437453631831",
+        "date": "2026-12-22",
+        "datetime": "2026-12-22 07:12",
+        "language": "英文",
+        "is_article": true,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B2",
+        "subcategory_name": "遊戲、3D 與影像",
+        "summary": "分享用 Claude Opus 5.6 搭配程式碼與 Blender 打造 7-Agent 動態設計工作室（導演、動畫師、3D 美術、攝影、音效、剪輯、審核）的完整指南，提供 7 個角色設定、帶動態模糊的渲染腳本、純程式碼生成音樂與音效腳本、Blender 3D 角色腳本，以及預設 `medium` effort 與先用短迴圈修最弱分鏡的實務做法。",
+        "why": "完整附上角色分工、渲染／音效／Blender 腳本與可直接貼進 Claude Code 的提示詞，且全片以程式碼生成而非影片模型抽卡，符合 C1、C2、C4、C5、C7（文末有追蹤呼籲，C6 依規至多 1 分）。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C2",
+            "name": "可重現"
+          },
+          {
+            "code": "C4",
+            "name": "新穎"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          },
+          {
+            "code": "C7",
+            "name": "時效"
+          }
+        ],
+        "score": 85,
+        "learn": [
+          "將 3D 動態短片製作拆為 7 個單一職責的 Agent，並把審核角色獨立於實作之外",
+          "結合 Blender 腳本、帶動態模糊的渲染腳本與程式碼音效腳本，不靠影片生成額度也能產出帶聲效的 3D 動畫",
+          "先用預設 `medium` effort 跑短迴圈並逐拍修正最弱畫面，再進行完整動畫輸出"
+        ],
+        "limit": null
+      },
+      {
+        "rank": 10,
+        "author": "libhhv",
+        "url": "https://x.com/libhhv/status/2135989848997556646",
+        "post_id": "2135989848997556646",
+        "date": "2026-12-24",
+        "datetime": "2026-12-24 14:43",
+        "language": "簡中",
+        "is_article": false,
+        "category": "B",
+        "category_name": "應用",
+        "subcategory": "B1",
+        "subcategory_name": "行銷與內容",
+        "summary": "將 AI 短影片製作拆解為「導演與動畫設計、選題與爆款研究、影片製作與剪輯、品質驗收與自動發布」4 個環節，整理 12 個 GitHub 開源工具與技能（含 Cinematic Video Master、Motion Design Skill、last30days、Remotion、librosa、Openverse、Concat 等），附上可直接交給 Agent 搭建流程的萬用提示詞與精簡 5 件組優先順序。",
+        "why": "把零散開源專案串成涵蓋選題、分鏡、卡點剪輯、抽幀驗收與發布文案的端到端短影片工作流，並提供可貼上的提示詞與起步 5 件組，符合 C1、C3、C5。",
+        "criteria": [
+          {
+            "code": "C1",
+            "name": "可執行"
+          },
+          {
+            "code": "C3",
+            "name": "實用效益"
+          },
+          {
+            "code": "C5",
+            "name": "清晰"
+          }
+        ],
+        "score": 75,
+        "learn": [
+          "依「導演思維 → 熱點選題 → Remotion 程式碼剪輯 → librosa 音樂卡點 → 抽幀驗收」5 件組快速搭建可重複的短影片產線",
+          "直接套用文末提示詞，要求 Agent 依本機環境篩選工具並加入人物一致性、畫面品質與鏡頭銜接的自動返工檢查"
+        ],
+        "limit": "貼文僅列出 12 個開源專案名稱與用途，未附各專案 GitHub 網址。"
+      }
+    ]
   }
 ]
